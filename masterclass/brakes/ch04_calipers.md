@@ -76,7 +76,7 @@
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Idea two: / **stiffness.** | BOARD: draw the STIFF ⟷ LIGHT scale. |
-| Let's play doctor. / The driver says: / *"The pedal is fine in slow corners, / but it goes soft in the BIG stops."* // What's happening? | Shelby: symptom first. ↑ Pause. |
+| Let's play doctor. / The driver says: / *"The pedal is fine in slow corners, / but it goes soft in the BIG stops."* // What's happening? | Be the doctor: symptom first. ↑ Pause. |
 | Highest pressures, / biggest clamp forces. / The caliper body opens up, like a mouth, / by a tiny amount. / Every fraction of a millimetre it opens / is pedal travel the driver feels / and no extra braking. / Milliken lists caliper flex / as a cause of a soft pedal. | BOARD: exaggerated sketch — caliper "C" opening. SCREEN: "Milliken RCVD p.749–750 — caliper flex → soft pedal". |
 | So why not make it out of steel? / Milliken again: / aluminium cuts unsprung weight, / but a steel caliper of the same design is stiffer. / That's the whole design problem in one sentence. / Stiff — or light. / F1 wants both. | HANDS: weigh two things in your palms. |
 | The answer is shape, not just material. / Machined from one block — monobloc — / so there's no joint to open. / Material only where the load path needs it. / Look at a modern caliper and it looks like a skeleton. / That's a structure engineer removing every gram / that doesn't carry load. | SCREEN: "Monobloc · skeleton design (e.g. six-piston caliper, 2015)". |
@@ -103,7 +103,7 @@
 | What do people think? / *"The 2026 rules allow eight pistons, / so every team will run eight."* | ↑ |
 | Why is that wrong? / Because eight pistons is a ceiling, not a target. / More pistons mean more seals, more parts, more mass on the wheel. / The right number depends on the pad length, the disc size, / the stiffness you can get / and how much braking that axle really does. / A rear axle sharing work with the MGU-K / may not need even six. | PACE− |
 | What's true? / **The rules set the limits. / The trade-off sets the number.** | ↓ |
-| Damaging admission: / I can't tell you what each team runs in 2026. / The caliper is open-source — the design is shared between teams — / but that's not the same as public. / What I can give you is the method / to judge any caliper you see. | Hormozi: admit the limit. Calm. |
+| Damaging admission: / I can't tell you what each team runs in 2026. / The caliper is open-source — the design is shared between teams — / but that's not the same as public. / What I can give you is the method / to judge any caliper you see. | Admit the limit. Calm. |
 
 ## Beat 8 — Drill (13:45–14:30)
 

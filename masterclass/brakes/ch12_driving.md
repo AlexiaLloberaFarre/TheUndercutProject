@@ -61,13 +61,18 @@
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Number one: / **SHAPE.** | BOARD: tick SHAPE. |
-| Here's the wrong way first. | Vinh: wrong → right. |
+| Here's the wrong way first. | Wrong → right demonstration. |
 | The road-driver's trace: / a gentle start, / pressure building, / and the hardest braking at the END, / because they realise late that they're too fast. | BOARD: draw a slow ramp ending in a spike near the corner, in red. |
 | Now the racing trace. / Hit it HARD at the start. / Rapid — but not instant — / so the car can settle onto its front tyres. / Then hold the tyres at the edge of locking. / Then bleed the pressure off, / smoothly, / all the way to turn-in and beyond. | BOARD: draw in black: a steep rise, a high plateau, a long taper. PACE+ on "hit it hard", PACE− on "bleed". |
 | Why is the biggest pressure at the START? / Because that's when the car is fastest. / And when it's fastest, / it has the most downforce pressing the tyres into the road. / As the car slows, the downforce falls away, / the grip falls away, / and the driver must ease off — / or lock the fronts. | SCREEN: "Downforce falls with the square of speed (formula1-dictionary.net, Brake Balance)". HANDS: palm pressing, then lifting. |
 | And the car changes during the race too. / As fuel burns, / the car gets lighter, / so the same pedal does a little more. | SCREEN: "Fuel burn → lighter car → braking changes through the race (reference book Ch. 6)". |
 | There's no ABS to save them. / No braking system in F1 may be designed to stop the wheels locking. / So the driver's foot is the anti-lock system. / They feel the edge through the pedal / and through the steering wheel. | SCREEN: "C11.4.1 — no anti-lock". |
 | Get it wrong, / and you've seen the result: / a puff of smoke from the front tyre, / and a flat spot on the rubber / that the driver feels for the rest of the stint. | SCREEN reference: inside-front lock-up (photo). |
+| Let's slow that trace down into its three phases. | PACE− · BOARD: number the trace 1 · 2 · 3. |
+| Phase one: / a rapid — but not instant — application of as much brake as possible. / How rapid depends on the car. / Stiff springs and dampers let you hit it faster. / Soft ones let the nose dive further, / so the ramp has to be longer and smoother. | BOARD: mark "1 — rapid, not instant". SCREEN: "Phase 1 speed depends on suspension stiffness (formula1-dictionary.net, Advanced Braking Technique)". |
+| Phase two: / once the car has settled onto the front tyres, / take them to the edge of locking. / The driver feels it as vibration — / through the pedal and through the steering wheel. | BOARD: "2 — at the edge". HANDS: fingertips trembling on an imaginary wheel. |
+| Phase three: / downshift to the exit gear / and release the pedal, / from full to zero, / as smoothly as possible. / Why smoothly? / Because braking is what keeps load on the front tyres. / Drop the pedal suddenly, / and you take that load away / at the exact moment the car needs it to turn in. | BOARD: "3 — release, full to zero". ↓ |
+| So which phase do you think costs the most lap time when it goes wrong? // Most people say phase two. / Very often it's phase three: / a sudden release, or a last-second extra dab, / unsettles the car right at turn-in — / and the driver has to slow down even more to catch it. | ↑ on the question. Pause two beats. SCREEN: "Turn-in is one of the moments most sensitive to sudden weight transfer (formula1-dictionary.net, Advanced Braking Technique)". |
 | **Key take-out: an F1 braking trace is fat at the start and tapered at the end — because the downforce is.** | Amplify: "Write that down." |
 
 ### Item 2 — TURN (7:30–10:30)
@@ -78,10 +83,11 @@
 | Back to the friction circle. / The tyre has a fixed budget of grip. / It can spend it on braking, / on cornering, / or on a mix. / But not more than the budget. | BOARD: the circle; arrow straight down = braking; arrow sideways = cornering. |
 | Milliken worked through one tyre, running at ninety-five percent of its limit: / ten hundred and forty-five pounds of force out of eleven hundred. / Before turn-in, all of it is braking. / As the steering comes in, / the braking force must come down — / so the total stays the same / and only its DIRECTION changes. / His words: / *"the brakes must be tapered off as the steering is tapered in."* | BOARD: rotate the arrow round the circle, same length. SCREEN quote: Milliken *RCVD* p.60. |
 | That's trail braking. / And it does something else. / Braking moves load onto the front tyres. / More load on the front, more front grip. / The brakes help the car TURN. | HANDS: tilt forward. |
-| And here's the doctor's case. / Driver: / *"The rear is coming round as soon as I touch the brakes."* // Diagnosis? | Shelby: symptom first. ↑ |
+| And here's the doctor's case. / Driver: / *"The rear is coming round as soon as I touch the brakes."* // Diagnosis? | Be the doctor: symptom first. ↑ |
 | Milliken's set-up guide answers it: / if the rear is coming round on brake application, / shift the brake balance FORWARD. / Too much rear braking on turn-in, / with the rear tyres already light, / and the car becomes — his words — / *"loose coming into the turn."* | SCREEN: "Milliken *RCVD* §12.2 items 6 & 29 (pp.393, 398)". |
 | And the opposite problem? / Many F1 cars oversteer on initial turn-in / and then understeer as they approach the apex. / The balance that is right on the straight / is not right at the apex. / That's why drivers adjust the brake balance corner by corner — / what engineers call "braking stability". | SCREEN: "Turn-in oversteer → understeer at apex; bias adjusted corner to corner (reference book Ch. 6)". |
 | One more from Milliken, for fast corners: / *"it is generally better to go into high-speed bends with the front tires limiting slightly."* / A car that slides at the front at two hundred and fifty is a car you can save. / A car that slides at the rear / usually isn't. | SCREEN quote: Milliken *RCVD* p.396, item 21. ↓ |
+| But it's a fine line. / Too much brake into the turn, / and the front tyres have nothing left for cornering: / heavy understeer. / Too little front bias — balance close to neutral — / and the rear tyres lock as they go light, / and the car spins / like a handbrake turn. // Where would you rather be, / as the engineer setting the balance? | SCREEN: "Too much trail braking → understeer · near-neutral bias → rear lock and spin (formula1-dictionary.net, Advanced Braking Technique)". ↑ on the question. |
 | **Key take-out: the brakes don't only slow the car. They steer it — by moving load and by sharing the tyre's budget.** | Amplify. |
 
 ### Item 3 — SWITCH (10:30–13:00)
@@ -105,8 +111,8 @@
 |---|---|
 | What do people think? / *"F1 drivers just brake later than everyone else."* | ↑ |
 | Why is that wrong? / Late is easy. / Anyone can brake late — once. / Then they lock the fronts, run wide, and lose the exit. | PACE+ |
-| What's true? / The fast driver brakes with the right SHAPE: / hardest when the downforce is highest, / tapering as it falls, / trailing into the turn / with the balance set for that corner. / Even road-driving coaches say the best drivers / have always used noticeably LESS brake wear than their rivals. / Less is more. | SCREEN: "'The best racing drivers have always had noticeably less brake wear than their rivals' (formula1-dictionary.net, Braking Technique)". |
-| Damaging admission: / we can measure pressure, / temperature, / slip, / g. / We can't measure feel. / The driver feels the edge through the pedal and the wheel / before any sensor shows it. / Our job is to make that feel consistent. | Hormozi: admit the model's limit. ↓ |
+| What's true? / The fast driver brakes with the right SHAPE: / hardest when the downforce is highest, / tapering as it falls, / trailing into the turn / with the balance set for that corner. / And it changes every lap. / Follow another car closely, / and the car ahead takes away some of your downforce — / so your braking point and your pressure must change. / A gust of wind, / oil or dirt on the line, / tyres going off: / the shape adapts. / Even road-driving coaches say the best drivers / have always used noticeably LESS brake wear than their rivals. / Less is more. | SCREEN: "'The best racing drivers have always had noticeably less brake wear than their rivals' (formula1-dictionary.net, Braking Technique)". |
+| Damaging admission: / we can measure pressure, / temperature, / slip, / g. / We can't measure feel. / The driver feels the edge through the pedal and the wheel / before any sensor shows it. / Our job is to make that feel consistent. | Admit the model's limit. ↓ |
 
 ## Beat 8 — Drill (14:00–15:00)
 

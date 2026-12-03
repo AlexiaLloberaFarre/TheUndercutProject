@@ -89,7 +89,7 @@
 |---|---|
 | Idea three: / **the pads, and the wear.** | BOARD: circle 3. |
 | Each caliper squeezes two pads — / one or two opposing pairs per wheel, the rules say. / Carbon-carbon, about two hundred grams each. / Different compounds conduct heat differently, / so they BITE differently in the first moment of braking. / They work properly above about five hundred degrees. / Too hot, and their heat conduction drops — / and the brakes fade. | SCREEN: "C11.3.5 · pad ~200 g · bite > ~500 °C (reference book Ch. 6)". BOARD: mark 500 on the axis. |
-| Let's play doctor. / At the end of a long straight / you see a puff of black dust from the front brakes. / The data says the disc is getting thinner, faster than predicted. // What's going on? | Shelby: symptom first. ↑ Pause. |
+| Let's play doctor. / At the end of a long straight / you see a puff of black dust from the front brakes. / The data says the disc is getting thinner, faster than predicted. // What's going on? | Be the doctor: symptom first. ↑ Pause. |
 | That black dust is carbon. / Oxidised. / Above an activation temperature of about six hundred degrees, / the carbon starts reacting with oxygen. / And it's not linear. / Past that point, oxidation grows exponentially with temperature. | BOARD: mark 600; draw a curve that bends upward. SCREEN: "Oxidation from ~600 °C, exponential (reference book p.167)". |
 | Then it feeds itself. / Less carbon / means less material to absorb the heat. / The disc runs hotter. / Hotter means faster oxidation. / A vicious circle — / fade, / and in the end, a disc that can break up. | BOARD: circular arrow: thinner → hotter → faster oxidation → thinner. ↓ |
 | That's why discs and pads have a thickness budget. / Only a few millimetres between the friction surface and the cooling holes. / When those are gone, the race is over. / In 2013 Brembo introduced a new material, CER, / that cut the maximum wear on the hardest tracks / from four or five millimetres / to about one. | SCREEN: "Brembo CER (2013): max wear 4–5 mm → ~1 mm on the hardest tracks (formula1-dictionary.net)". |
@@ -103,7 +103,7 @@
 | What do people think? / *"Brake wear depends on how HARD you brake, and how OFTEN."* | ↑ |
 | Why is that wrong for carbon? / Because the wear isn't proportional to pressure, / or to time. / It follows TEMPERATURE. / Two drivers can brake just as hard. / The one whose discs spend more time above six hundred degrees / eats them. | PACE− |
 | What's true? / **Wear is a temperature problem — which makes it a COOLING problem.** / The proof: / that's why teams change the number of holes per track, / and why the next chapter exists. | ↓ |
-| Damaging admission: / friction wear still exists — oxidation just dominates. / And the exact activation temperature depends on the material, / which each supplier keeps to itself. / Six hundred degrees is the order of magnitude, not a constant of nature. | Hormozi: admit the limit. |
+| Damaging admission: / friction wear still exists — oxidation just dominates. / And the exact activation temperature depends on the material, / which each supplier keeps to itself. / Six hundred degrees is the order of magnitude, not a constant of nature. | Admit the limit. |
 
 ## Beat 8 — Drill (13:50–14:35)
 
