@@ -1,6 +1,6 @@
 # Chapter 11 — Load transfer and brake balance
 
-**Part III · Analysing performance** · Target length: 13–15 min (≈1,500 spoken words + demos and board work)
+**Part III · Analysing performance** · Target length: 14–16 min (≈1,800 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can calculate how much load moves to the front under braking, work out the ideal front brake share at low and high speed, and explain why the right brake balance changes with speed, deceleration and corner — and how a driver and engineer find it. Three ideas: **TRANSFER · TARGET · MOVING TARGET.**
 
@@ -14,14 +14,14 @@
 |---|---|
 | At four g, / forget the downforce in your calculation / and you'd put almost EIGHTY percent of the braking on the front. // Include it, / and the answer is about FIFTY-SIX. | Clip from Beat 6, Item 2. ↓ on "fifty-six". SCREEN: "78 % vs 56 %". |
 
-## Beat 1 — Hook (0:15–0:45)
+## Beat 1 — Hook (0:15–0:40)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Milliken wrote one sentence that defines this whole chapter: / *"The vehicle will not achieve the maximum braking deceleration / unless all four tires are brought to the friction peak simultaneously."* | SCREEN quote. Source: Milliken RCVD p.751. |
 | All four. / At the same moment. / While the load on each one is changing every millisecond. / That's the brake balance problem. | PACE− · ↓ |
 
-## Beat 2 — Three whys (0:45–1:45)
+## Beat 2 — Three whys (0:40–1:25)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -29,14 +29,14 @@
 | Why now? / Because since 2014, and even more in 2026, / the rear axle is braked by three sources — engine, MGU-K, hydraulics — / blended by the brake-by-wire. / The balance the driver feels / is the result of a control system, / and engineers have to understand the physics underneath it. | SCREEN: "C11.6 — rear brake control ≤ 1.2 × driver's rear master-cylinder pressure". |
 | Why me? / *I work in F1 as a controls engineer.* / [YOUR STORY — 15 s: a moment when a small balance change — or a balance misunderstanding — made a big difference. No team, no data.] | *Italics*. ↓ |
 
-## Beat 3 — Promise and count (1:45–2:20)
+## Beat 3 — Promise and count (1:25–1:50)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Three ideas. / **TRANSFER:** how much load moves forward. / **TARGET:** the ideal balance, from the physics. / **MOVING TARGET:** why that ideal changes all the way through a corner. | BOARD: three headings. |
 | By the end you'll be able to calculate a balance / — and explain why the driver still has to change it. | ↓ |
 
-## Beat 4 — Define the terms (2:20–3:20)
+## Beat 4 — Define the terms (1:50–2:35)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -45,7 +45,7 @@
 | **Static weight distribution:** the share of weight on the front axle with the car standing still. / The 2026 rules, at the minimum mass, / pin it between about forty-four and forty-six percent. | SCREEN: "C4.2 — in qualifying, front ≥ 0.44 × minimum mass, rear ≥ 0.54 × minimum mass". |
 | **Brake balance:** the front axle's share of the total braking force. | BOARD: seesaw, pivot. |
 
-## Beat 5 — Kill the zombie (3:20–4:30)
+## Beat 5 — Kill the zombie (2:35–3:25)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -56,7 +56,7 @@
 
 ## Beat 6 — The three ideas
 
-### Item 1 — TRANSFER (4:30–7:00)
+### Item 1 — TRANSFER (3:25–5:50)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -71,7 +71,7 @@
 | He has a phrase for what the driver feels: / brake in a turn, / the load shifts from rear to front, / and the car *"tucks in."* / His cure is the same as before: / a lower CG. | SCREEN: "Braking in a turn → car 'tucks in' · lower CG reduces it (Milliken p.398, item 28)". ↓ |
 | **Key take-out: load transfer is set by deceleration and h over ℓ — and nothing the suspension geometry does can change what the tyres feel.** | Amplify. |
 
-### Item 2 — TARGET (7:00–10:00)
+### Item 2 — TARGET (5:50–8:40)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -82,10 +82,11 @@
 | Because Milliken says the static loads must include / *"any aero effects (download, drag) at the speed of interest."* / At three hundred kilometres an hour, / an F1 car's downforce can be more than its own weight. / Let's assume twice the weight, / with the same forty-five percent at the front. / Total vertical load: three times the weight. / Front: forty-five percent of that, plus the transfer. / **Ideal front share: about fifty-six percent.** | SCREEN quote: Milliken p.752. BOARD: "Total = W + 2W = 3W · Front = 0.45 × 3W + 0.33W = 1.68W · share = 1.68 ÷ 3 ≈ 56 %". SCREEN: "Downforce > car weight possible (formula1-dictionary.net, 'Braking Technique'); 2 × W is an assumption". |
 | Did you notice what happened? / The downforce DILUTES the load transfer. / Forget the aero, / and you'd lock the fronts at every high-speed braking zone. | ↑ · "Did you notice?" |
 | One more correction from Milliken. / Tyres are load-sensitive: / their grip coefficient drops as the load rises. / So the lightly loaded rear tyres grip a little better per kilo / — and the real ideal sits slightly further REARWARD / than the load share says. | SCREEN: "Load sensitivity → rear μ slightly higher → ideal slightly rearward (Milliken p.752)". |
+| Quick question: / if a tyre gets less grip per kilo as its load rises, / when does the whole car brake best? // ... / Milliken's answer, from his set-up guide: / *"theoretical best braking occurs with the tires evenly loaded."* / Which is why he wants the CG low — / and towards the rear. | ↑ · pause two beats. SCREEN: "Milliken RCVD p.391, §12.2 item 1". ↓ on "rear". |
 | How do you find it on track? / Milliken's procedure: start with the balance toward the front — front lock-up. / Then move it rearward, step by step, / until rear lock-up — *"leading to a spin"* — is approached. / And his warning: / *"A common mistake when making small adjustments is to adjust in the wrong direction!"* | SCREEN: "Milliken p.751 — set-up procedure". PACE− on the warning. A little smile. |
 | **Key take-out: the ideal balance follows the vertical loads — including the aero at that speed.** | Amplify. |
 
-### Item 3 — MOVING TARGET (10:00–12:40)
+### Item 3 — MOVING TARGET (8:40–11:50)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -101,32 +102,32 @@
 | [YOUR STORY — 20 s, optional: how a driver describes balance in their own words, and how you translate that into numbers. No team, no data.] | *Italics*. |
 | **Key take-out: there is no single right balance — there's a right balance for this speed, this deceleration, this corner, this lap.** | Amplify. |
 
-## Beat 7 — Belief-breaker: spot the error (12:40–13:40)
+## Beat 7 — Belief-breaker: spot the error (11:50–13:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | What do people think? / *"If it's in the textbook, the formula is right."* | ↑ |
 | Here's a test. / Milliken gives the anti-dive percentage in the text on page six-eighteen: / percent front braking, times tan phi, times L over h. / That's what the derivation on the page before gives you. / But Figure 17.13, on the same page, / prints it DIVIDED by the percent front braking. | SCREEN: both formulas side by side. Source: Milliken pp.617–618. |
-| Plug in sixty percent front braking, tan phi of zero-point-one, our h over L. / The text gives about seventy-three percent anti-dive. / The figure gives about two hundred percent. / One of them is a misprint — / and the derivation tells you which. |
-| And there's a second check, / with no algebra at all. / Milliken defines a hundred percent anti-dive / as ALL the transfer going through the arms — / the nose doesn't move. / So what would two hundred percent mean? // ... / The nose RISING as you brake. / That alone should make you suspicious. | ↑ on the question · pause. SCREEN: "100 % anti = no spring deflection (Milliken p.618) → 200 % = nose lifts under braking?". | BOARD: "Text: 0.6 × 0.1 × 12.1 ≈ 0.73 → 73 % · Figure: 0.1 ÷ (0.082 × 0.6) ≈ 2.0 → 200 % ✗". |
+| Plug in sixty percent front braking, tan phi of zero-point-one, our h over L. / The text gives about seventy-three percent anti-dive. / The figure gives about two hundred percent. / One of them is a misprint — / and the derivation tells you which. | BOARD: "Text: 0.6 × 0.1 × 12.1 ≈ 0.73 → 73 % · Figure: 0.1 ÷ (0.082 × 0.6) ≈ 2.0 → 200 % ✗". |
+| And there's a second check, / with no algebra at all. / Milliken defines a hundred percent anti-dive / as ALL the transfer going through the arms — / the nose doesn't move. / So what would two hundred percent mean? // ... / The nose RISING as you brake. / That alone should make you suspicious. | ↑ on the question · pause. SCREEN: "100 % anti = no spring deflection (Milliken p.618) → 200 % = nose lifts under braking?". |
 | What's true? / **Even the best book in the field has typos. / Derive it yourself, / and you'll never be fooled by one.** | ↓ |
 | Damaging admission: / my CG height, my downforce and my weight distribution in this chapter / are assumptions chosen to be plausible — not any team's real numbers. / The method is exact. / The inputs are illustrative. | Calm. |
 
-## Beat 8 — Drill (13:40–14:40)
+## Beat 8 — Drill (13:15–14:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Pen. / Five minutes. | SCREEN: "Worksheet — Chapter 11 · 5 minutes". |
 | One: / calculate the load transfer at two g for our car. / Two: / find the ideal front share at two g with downforce equal to the car's weight. / Three: / the driver says "the car won't turn in under braking". / Which way do you move the balance? // Write it down. | PACE− |
 
-## Beat 9 — Amplify and re-hook (14:40–15:10)
+## Beat 9 — Amplify and re-hook (14:00–14:30)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | The line to keep: / **"All four tyres at the peak, at the same moment — and the moment keeps moving."** | Repeat, slower. |
 | We've done the physics. / Energy, tyre, load. / Now we hand it to a human being / with one foot, / no ABS, / and about two seconds. / Part Four: / **driving the brakes.** | Re-hook. ↑ |
 
-## Beat 10 — Recap and Now (15:10–15:50)
+## Beat 10 — Recap and Now (14:30–15:10)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -153,11 +154,11 @@
 
 ## Sources for this chapter
 
-- Milliken & Milliken, *Race Car Vehicle Dynamics* (SAE, 1995): §18.5 pp.684–685 (ΔW = (h/ℓ)·W·Ax; front gains load under braking); §20.3 pp.751–752 (all four tyres at peak; end locking first loses cornering; adjustment methods; set-up procedure and "wrong direction" warning; W1/W2 braked equations including aero "at the speed of interest"; a/g up to 3.0 with aero; low CG and long wheelbase; load sensitivity); §12.2 pp.390–398 (items 1, 3, 4, 6, 18–21, 28, 29); §17.3 pp.617–620 (antis do not change tyre-patch load transfer; Fig. 17.12; text equation p.618 vs Fig. 17.13).
-- Brembo Hungaroring 2021 vs 2022 data, as reproduced in the F1 technical reference, Ch. 6 (T12 pedal load 115 → 143 kg; heavier 2022 cars, 18-inch wheels).
+- Milliken & Milliken, *Race Car Vehicle Dynamics* (SAE, 1995): §18.5 pp.684–685 (ΔW = (h/ℓ)·W·Ax; front gains load under braking); §20.3 pp.751–752 (all four tyres at peak; end locking first loses cornering; adjustment methods; set-up procedure and "wrong direction" warning; W1/W2 braked equations including aero "at the speed of interest"; a/g up to 3.0 with aero; low CG and long wheelbase; load sensitivity); §12.2 pp.390–398 (item 1 evenly loaded tyres brake best, CG low and rearward p.391; items 3, 4, 6; item 19 rear-biased car may lock the rears and swap ends at high speed p.396; item 20 aero downforce distribution and braking stability p.396; item 21 p.396; item 28 the car "tucks in" when braking in a turn, lower CG reduces it p.398; item 29 p.398); §17.3 pp.617–620 (antis do not change tyre-patch load transfer; 100 % anti = no spring deflection p.618; Fig. 17.12; text equation p.618 vs Fig. 17.13).
+- Brembo Hungaroring 2021 vs 2022 data, as reproduced in the F1 technical reference, Ch. 6 (T12 pedal load 115 → 143 kg; heavier 2022 cars, 18-inch wheels; total braking distance −26 m, T2 133 → 107 m, braking time −0.15 s, max −4.6 g at T1, 19 % of the lap braking; 2022 cars faster in high-speed corners, slower in slow ones — p.156).
 - formula1-dictionary.net: "Brake Balance" (balance set by the driver; changes with fuel, grip, rain; downforce falls with the square of speed; balance shifts rearward as speed falls) and "Braking Technique" (aero downforce can exceed double the car's weight).
 - FIA 2026 F1 Regulations, Section C Issue 21; 2027 Section C Issue 04.
 
-**Assumptions stated on camera:** h = 0.28 m; ℓ = 3.4 m (the regulatory maximum); static front share 45 %; downforce = 2 × weight at high speed with 45 % front aero share; equal tyre μ front and rear; drag and aero pitching moment ignored.
+**Assumptions stated on camera:** h = 0.28 m; ℓ = 3.4 m (the regulatory maximum; the 3.0 m wheelbase in Item 1 is a hypothetical comparison); static front share 45 %; downforce = 2 × weight at high speed with 45 % front aero share; equal tyre μ front and rear; drag and aero pitching moment ignored.
 
 **Corrections applied:** "around 10 % of the retardation force is transferred" (formula1-dictionary.net) is imprecise — it is *load* that transfers, and the amount depends on deceleration and h/ℓ; the claim that "no balance adjustment is possible while braking" is pre-2014 framing — since 2014 the brake-by-wire changes rear pressure during the stop within C11.6.

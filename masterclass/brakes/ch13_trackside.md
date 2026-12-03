@@ -1,6 +1,6 @@
 # Chapter 13 — Trackside brake engineering
 
-**Part IV · Driving and operating it** · Target length: 14–16 min (≈1,950 spoken words + demos and board work)
+**Part IV · Driving and operating it** · Target length: 16–18 min (≈1,950 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can read a circuit's braking data, choose a cooling approach for it, watch the right numbers during a session, and know exactly what the rules let them change — and when: **MEASURE · READ · MANAGE.**
 

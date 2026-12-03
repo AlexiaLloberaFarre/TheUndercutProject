@@ -1,6 +1,6 @@
 # Chapter 14 — Capstone: brake engineer for a weekend
 
-**Part IV · Driving and operating it** · Target length: ≈ 14 min spoken (≈ 1,950 words + presenter stories) · ≈ 20 min with the viewer's worksheet pauses
+**Part IV · Driving and operating it** · Target length: ≈ 14 min spoken (≈ 1,950 words + presenter stories) · ≈ 24 min with the viewer's worksheet pauses
 
 > **Chapter promise:** by the end, the viewer has run a full race weekend as the brake engineer — prepared the car, reacted to three events, and briefed the team in 60 seconds — and leaves with a playbook for their first months in a real team: **PREPARE · REACT · BRIEF.**
 

@@ -1,6 +1,6 @@
 # Chapter 12 — Driving the brakes
 
-**Part IV · Driving and operating it** · Target length: 14–16 min (≈1,900 spoken words + demos and board work)
+**Part IV · Driving and operating it** · Target length: 16–18 min (≈1,900 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can sketch what a racing driver does with the brake pedal through one corner, explain *why* each phase looks the way it does, and say which tools the driver has — and doesn't have — to control it: **SHAPE · TURN · SWITCH.**
 

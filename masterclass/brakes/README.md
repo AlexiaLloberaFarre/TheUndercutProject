@@ -9,17 +9,17 @@ A 14-chapter video masterclass for future Formula 1 engineers. Each chapter is a
 | **I — What a braking system is** | 1 | [Road car vs F1 car: same principle, different world](ch01_road_vs_f1.md) | [ws](ch01_worksheet.md) | [img](ch01_images.md) | 14–16 min |
 | | 2 | [Anatomy: from the foot to the tyre](ch02_anatomy.md) | [ws](ch02_worksheet.md) | [img](ch02_images.md) | 14–16 min |
 | **II — The components** | 3 | [Pedal box & hydraulics](ch03_pedal_box_hydraulics.md) | [ws](ch03_worksheet.md) | [img](ch03_images.md) | 14–16 min |
-| | 4 | [Calipers](ch04_calipers.md) | [ws](ch04_worksheet.md) | [img](ch04_images.md) | 13–15 min |
-| | 5 | [Discs & pads: carbon-carbon (and what 2026 adds)](ch05_discs_pads.md) | [ws](ch05_worksheet.md) | [img](ch05_images.md) | 13–15 min |
+| | 4 | [Calipers](ch04_calipers.md) | [ws](ch04_worksheet.md) | [img](ch04_images.md) | 14–16 min |
+| | 5 | [Discs & pads: carbon-carbon (and what 2026 adds)](ch05_discs_pads.md) | [ws](ch05_worksheet.md) | [img](ch05_images.md) | 14–16 min |
 | | 6 | [Cooling](ch06_cooling.md) | [ws](ch06_worksheet.md) | [img](ch06_images.md) | 14–16 min |
-| | 7 | [Brake-by-wire](ch07_brake_by_wire.md) | [ws](ch07_worksheet.md) | [img](ch07_images.md) | 13–15 min |
-| | 8 | [2026: the rear axle becomes a power plant](ch08_2026_power_plant.md) | [ws](ch08_worksheet.md) | [img](ch08_images.md) | 13–15 min |
-| **III — Analysing performance** | 9 | [The physics of stopping: energy, power, g-g](ch09_physics_of_stopping.md) | [ws](ch09_worksheet.md) | [img](ch09_images.md) | 13–15 min |
-| | 10 | [The tyre is the real brake: slip, lock-up, friction circle](ch10_tyre.md) | [ws](ch10_worksheet.md) | [img](ch10_images.md) | 13–15 min |
-| | 11 | [Load transfer and brake balance](ch11_load_transfer_balance.md) | [ws](ch11_worksheet.md) | [img](ch11_images.md) | 13–15 min |
-| **IV — Driving and operating it** | 12 | [Driving the brakes](ch12_driving.md) | [ws](ch12_worksheet.md) | [img](ch12_images.md) | 13–15 min |
-| | 13 | [Trackside brake engineering](ch13_trackside.md) | [ws](ch13_worksheet.md) | [img](ch13_images.md) | 13–15 min |
-| | 14 | [Capstone: brake engineer for a weekend](ch14_capstone.md) | [ws](ch14_worksheet.md) | [img](ch14_images.md) | ≈20 min with pauses |
+| | 7 | [Brake-by-wire](ch07_brake_by_wire.md) | [ws](ch07_worksheet.md) | [img](ch07_images.md) | 14–16 min |
+| | 8 | [2026: the rear axle becomes a power plant](ch08_2026_power_plant.md) | [ws](ch08_worksheet.md) | [img](ch08_images.md) | 14–16 min |
+| **III — Analysing performance** | 9 | [The physics of stopping: energy, power, g-g](ch09_physics_of_stopping.md) | [ws](ch09_worksheet.md) | [img](ch09_images.md) | 14–16 min |
+| | 10 | [The tyre is the real brake: slip, lock-up, friction circle](ch10_tyre.md) | [ws](ch10_worksheet.md) | [img](ch10_images.md) | 14–16 min |
+| | 11 | [Load transfer and brake balance](ch11_load_transfer_balance.md) | [ws](ch11_worksheet.md) | [img](ch11_images.md) | 14–16 min |
+| **IV — Driving and operating it** | 12 | [Driving the brakes](ch12_driving.md) | [ws](ch12_worksheet.md) | [img](ch12_images.md) | 16–18 min |
+| | 13 | [Trackside brake engineering](ch13_trackside.md) | [ws](ch13_worksheet.md) | [img](ch13_images.md) | 16–18 min |
+| | 14 | [Capstone: brake engineer for a weekend](ch14_capstone.md) | [ws](ch14_worksheet.md) | [img](ch14_images.md) | ≈24 min with pauses |
 
 All chapters are **drafts for the presenter's review**. `[YOUR STORY — …]` slots must be filled or cut before filming.
 
@@ -80,13 +80,13 @@ Only the latest official FIA documents, downloaded from fia.com on 3 December 20
 | Document | Issue | Date |
 |---|---|---|
 | 2026 F1 Regulations — Section A General Provisions | 03 | 25 Jun 2026 |
-| 2026 F1 Regulations — Section B Sporting | 09 | 1 Oct 2026 |
+| 2026 F1 Regulations — Section B Sporting | 09 | 14–16 min |
 | 2026 F1 Regulations — Section C Technical | 21 | 19 Oct 2026 |
-| 2026 F1 Regulations — Section D Financial (F1 Teams) | 08 | 1 Oct 2026 |
-| 2026 F1 Regulations — Section E Financial (PU Manufacturers) | 07 | 19 Oct 2026 |
-| 2026 F1 Regulations — Section F Operational | 11 | 1 Oct 2026 |
+| 2026 F1 Regulations — Section D Financial (F1 Teams) | 08 | 14–16 min |
+| 2026 F1 Regulations — Section E Financial (PU Manufacturers) | 07 | 14–16 min |
+| 2026 F1 Regulations — Section F Operational | 11 | 14–16 min |
 | 2027 F1 Regulations — Section B Sporting | 01 | 19 Oct 2026 |
-| 2027 F1 Regulations — Section C Technical | 04 | 19 Oct 2026 |
+| 2027 F1 Regulations — Section C Technical | 04 | 14–16 min |
 
 Regulations change several times a year. **Check fia.com for a newer issue before filming or publishing.**
 
