@@ -1,6 +1,6 @@
 # Chapter 3 — Pedal box & hydraulics
 
-**Part II · The components** · Target length: 14–16 min (≈1,750 spoken words + demos and board work)
+**Part II · The components** · Target length: 14–16 min (≈1,900 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can follow the driver's foot force through the pedal, the balance bar, the master cylinders and the fluid — and calculate, with Milliken's two equations, how one human leg makes F1 braking pressure with **no servo at all**.
 
@@ -58,7 +58,7 @@
 
 ## Beat 6 — The three parts
 
-### Part 1 — THE LEVER (4:15–7:30)
+### Part 1 — THE LEVER (4:15–7:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -73,7 +73,7 @@
 | One more check from Milliken: / with two master cylinders and a balance bar, / make sure NOTHING binds. / A sticky bar / silently changes the balance. | Source caption: Milliken RCVD p.749. |
 | **Key take-out: the pedal multiplies the foot. The balance bar decides where that force goes.** | Amplify. |
 
-### Part 2 — THE PUMP (7:30–10:00)
+### Part 2 — THE PUMP (7:15–10:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -87,7 +87,7 @@
 | The pushrod must let the piston return fully, / so the cylinder refills between every application. / And the car carries brake-pressure and pedal sensors, / so the electronics see exactly what the driver asks for. | SCREEN: "C8.6.2(e) — spare brake pressure & pedal sensor permitted". |
 | **Key take-out: the master cylinder turns force into pressure. Its size is a trade between pressure and pedal travel.** | Amplify. |
 
-### Part 3 — THE FLUID (10:00–12:15)
+### Part 3 — THE FLUID (10:00–12:30)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -102,7 +102,7 @@
 | And the fluid itself: / a synthetic fluid that stays stable at very high temperatures, / changed every race weekend / because of that word — / hygroscopic. | ↓ |
 | **Key take-out: the fluid is only a perfect link while it stays liquid and free of air.** | Amplify. |
 
-## Beat 7 — Belief-breaker: the numbers (12:15–14:15)
+## Beat 7 — Belief-breaker: the numbers (12:30–14:30)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -118,20 +118,20 @@
 | A hundred and forty-eight kilos. / To be honest: I picked the pedal ratio so the answer lands there. / But look at the point: / with plausible levers and areas, / one leg reaches the hundred-and-forty-seven, hundred-and-forty-eight kilos / Brembo measured on the pedal into the big stops at Montréal in 2022. / No booster. / Just levers, areas — and carbon. | SCREEN: "Montréal 2022: 147–148 kg pedal load (Brembo)". ↓ |
 | And here's the twist. / Run the same numbers with a ROAD pad, mu nought point four. / The pressure jumps to about a hundred and forty-five bar. / The foot would need about two hundred and sixty kilos. / **Part of the reason F1 has no servo / is the carbon itself.** | BOARD: "μ 0.4 → p ≈ 145 bar → foot ≈ 260 kgf". Amplify. |
 
-## Beat 8 — Drill (14:15–15:00)
+## Beat 8 — Drill (14:30–15:10)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Pen. / Five minutes. / Your worksheet has one calculation: / does a rear caliper I give you / pass the 2026 rule — / two thousand five hundred newton-metres at a hundred and fifty bar? // Write it down. Then come back. | SCREEN: "Worksheet — Chapter 3 · 5 minutes". PACE− |
 
-## Beat 9 — Amplify and re-hook (15:00–15:30)
+## Beat 9 — Amplify and re-hook (15:10–15:35)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | The line to keep: / **"The leg is the only power source — the hydraulics are the multiplier."** / Once more: / the leg is the power. / The hydraulics multiply it. | Repeat slower. |
 | All that pressure ends up in one place: / the caliper. / Next chapter: / why an F1 caliper weighs two kilos, / why its pistons are different sizes, / and why the rules care how STIFF its metal is. | Re-hook into Chapter 4. ↑ |
 
-## Beat 10 — Recap and Now (15:30–16:00)
+## Beat 10 — Recap and Now (15:35–16:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|

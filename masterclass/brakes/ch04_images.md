@@ -33,5 +33,12 @@ For use with [IMAGE_AGENT_GUIDELINES.md](IMAGE_AGENT_GUIDELINES.md). Script: [ch
 | C04-S25 | 7 Belief-breaker · 12:40 | "Eight pistons: a ceiling, not a target" — 1–4 pairs shown as a range bar. | TEXT + DRAW | 2026 | — | C11.2.4 | — |
 | C04-S26 | 8 Drill · 13:45 | "Worksheet — Chapter 4 · 5 minutes". | TEXT | — | — | — | — |
 | C04-S27 | ⚖ end card | Regulations box summary (C11.2.1–5, C11.1.2, C15.1.4, C15.2.1.b, C10.6.1, C17 5B, 2027 C15.3.7). | TEXT | 2026/2027 | — | FIA Section C Iss. 21; 2027 Iss. 04 | — |
+| C04-S28 | 6 Clamp · 5:00 | "C11.2.1 — calliper = parts stressed by brake pressure; excludes discs, pads, pistons, hoses, fittings, attachment bolts" — caliper outline with excluded parts greyed out. | TEXT + DRAW | 2026 | — | FIA Section C Iss. 21 | — |
+| C04-S29 | 6 Clamp · 6:50 | Piston drawn twice: new pad (short stroke) vs worn pad (long stroke), small LVDT sensor beside it. | DRAW | — | — | Reference book Ch. 6 (wear sensors) | — |
+| C04-S30 | 6 Stiffness · 8:50 | Board: "Steel ≈ 200 ÷ 7.8 ≈ 26 · Al ≈ 70 ÷ 2.7 ≈ 26 → per kilo: a draw". | DRAW | — | — | Typical textbook values | — |
+| C04-S31 | 6 Stiffness · 9:20 | "C11.2.3 — ≤ 3 attachments (2022: two)"; caliper sketch with a third mounting point where the body opens. | TEXT + DRAW | 2026 | — | FIA Section C Iss. 21; reference book (2022 rule) | — |
+| C04-S32 | 6 Heat · 11:20 | "C11.5 — liquid cooling of the brakes is forbidden". | TEXT | 2026 | — | FIA Section C Iss. 21 | — |
+| C04-S33 | 6 Heat · 12:25 | "Milliken RCVD p.750 — bleed screws at the top; tap to free bubbles" (text only, no book cover). | TEXT | 1995 | — | — | — |
+| C04-S34 | 7 Belief-breaker · 13:30 | Chain card: "Safety car → little MGU-K harvesting → rear brakes do all the work → overheating risk". | TEXT + DRAW | — | — | Reference book Ch. 6 | — |
 
 **Notes for the researcher:** free-licence F1 caliper photos are scarce; motorsport-show displays and museum exhibits are good sources. Label every photo with its year — pre-2022 calipers differ from 2026 rules. Exclude Alpine and garage interiors.

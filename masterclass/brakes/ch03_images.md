@@ -33,5 +33,8 @@ For use with [IMAGE_AGENT_GUIDELINES.md](IMAGE_AGENT_GUIDELINES.md). Script: [ch
 | C03-S25 | 7 Belief-breaker · 14:00 | μ comparison: carbon 0.7 → 83 bar → 148 kgf vs road pad 0.4 → 145 bar → 260 kgf. Two bars. | DATA | — | — | Script calculation | — |
 | C03-S26 | 8 Drill · 14:15 | "Worksheet — Chapter 3 · 5 minutes". | TEXT | — | — | — | — |
 | C03-S27 | ⚖ end card | Regulations box summary (C11.1.1–C11.1.4, C11.4.2, C12.5.5, C8.6.2(e), C17 1K/5D, C7.3.3 2027, App. B2 1.2). | TEXT | 2026/2027 | — | FIA Sections B, C | — |
+| C03-S28 | 6 Pump · 8:30 | Question card: *"Pedal too long — bigger or smaller master cylinder?"* then "Bigger → less travel, more foot force". | TEXT | — | — | Script | — |
+| C03-S29 | 6 Fluid · 11:50 | "C11.1.1 — a failure in one circuit must leave the pedal operating the other"; board: two circuits, red line crossed out, blue still working. | TEXT + DRAW | 2026 | — | FIA Section C Iss. 21 | — |
+| C03-S30 | 7 Belief-breaker · 12:35 | Guess card: "Your guess: ___ bar" (one front caliper, ≈ 5 g stop). | TEXT | — | — | — | — |
 
 **Notes for the researcher:** free-licence photos of F1 pedal boxes and reservoirs are rare — a GT, F3/F4 or club single-seater pedal box is acceptable if labelled "illustrative — [car/series, year]". Never use garage-interior shots or the Alpine team.

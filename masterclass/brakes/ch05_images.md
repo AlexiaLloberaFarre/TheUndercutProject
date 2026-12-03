@@ -33,5 +33,13 @@ For use with [IMAGE_AGENT_GUIDELINES.md](IMAGE_AGENT_GUIDELINES.md). Script: [ch
 | C05-S25 | 7 Belief-breaker · 13:00 | "Wear follows temperature, not pressure or time" card. | TEXT | — | — | — | — |
 | C05-S26 | 8 Drill · 13:50 | "Worksheet — Chapter 5 · 5 minutes". | TEXT | — | — | — | — |
 | C05-S27 | ⚖ end card | Regulations box summary (C11.3.1–5, C15.4, C17 5A, App. B2 1.1; 2022→2026 changes). | TEXT | 2026 | — | FIA Sections B, C | — |
+| C05-S28 | 6 Material · 6:20 | "Below ~350 °C: little grip → warm the brakes before the start and behind the safety car"; temperature axis with the cold zone greyed. | TEXT + DRAW | — | — | Reference book Ch. 6 | — |
+| C05-S29 | 6 Disc · 9:35 | Doctor card: *"The pedal is low — and the steering wheel shakes when I brake."* | TEXT | — | — | — | — |
+| C05-S30 | 6 Disc · 9:55 | Milliken quote card p.750 "Any runout will knock the pads back and cause a low pedal" (text only, no book cover); board: wobbling disc edge pushing a pad back. | TEXT + DRAW | 1995 | — | — | — |
+| C05-S31 | 6 Wear · 10:55 | Jarno Trulli quote card (text only): "During the first milliseconds after pressing the brake-pedal; it feels like nothing is happening." | TEXT | Trulli raced 1997–2011 | — | formula1-dictionary.net | — |
+| C05-S32 | 6 Wear · 11:10 | "Milliken RCVD p.750 — new pads must be bedded in" (text only). | TEXT | 1995 | — | — | — |
+| C05-S33 | 6 Wear · 11:30 | Brake dust from a front wheel during a race weekend (any car; the 2018 Mexico RB14 photo in the reference book p.167 is REFERENCE ONLY, copyright). | PHOTO | Any; label year | "F1 brake dust", "Formula One brake dust cloud", "carbon brake dust race" | Wikimedia Commons, Flickr | DRAW |
+| C05-S34 | 6 Wear · 12:30 | Sensor sketch: disc surface temperature sensor + inner and outer pad wear sensors. | DRAW | c. 2016 | — | formula1-dictionary.net | — |
+| C05-S35 | 7 Belief-breaker · 13:45 | "Too hot on one axle → move the balance towards the cooler axle"; balance bar sketch shifting towards the cooler axle. | TEXT + DRAW | — | — | Reference book p.169 | — |
 
 **Notes for the researcher:** many published disc photos show older drilling patterns — label each with its year and do not present it as a 2026 disc. Rebuild all Brembo infographics as data graphics from the numbers. Exclude Alpine and garage interiors.
