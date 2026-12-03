@@ -24,14 +24,21 @@ For use with [IMAGE_AGENT_GUIDELINES.md](IMAGE_AGENT_GUIDELINES.md). Script: [ch
 | C13-S14 | 6 Read · 7:15 | Bar chart: % of lap braking c.2017 — Monaco 23, Singapore 23, Hungaroring 22, Mexico 21, Shanghai 21, Spa 12, Monza 12. | DATA | c.2017 | — | Brembo via formula1-dictionary.net | — |
 | C13-S15 | 6 Read · 8:00 | Montréal 2022 circuit card rebuilt: effort HARD, 18 %, 7 zones, all seven corners (speeds, distance, time, g, pedal, kW). | DATA | 2022 | — | Brembo card in reference book — **rebuild, do not screenshot** | — |
 | C13-S16 | 6 Read · 8:30 | Simple Montréal track outline with T13 highlighted (presenter's drawing; no official logo). | DRAW | — | — | Reference for drawing: freely licensed circuit map on Wikimedia Commons | — |
-| C13-S17 | 6 Read · 9:00 | Hungaroring 2021 vs 2022 comparison: −26 m · −0.15 s · +0.2 g · T12 pedal 115 → 143 kg. | DATA | 2021/2022 | — | Brembo data in reference book | — |
-| C13-S18 | 6 Manage · 10:20 | Rear wheel with three braking sources; MGU-K crossed out under safety car. | DRAW | — | — | — | — |
-| C13-S19 | 6 Manage · 11:00 | C10.8.3(d) text card: "except for driving of the car". | TEXT | 2026 | — | FIA C Iss. 21 | — |
-| C13-S20 | 6 Manage · 11:30 | Parc fermé permitted-work card (Appendix B2 1.1, 1.2, 2.8; B3.5.4). | TEXT | 2026 | — | FIA B Iss. 09 | — |
-| C13-S21 | 6 Manage · 12:00 | "CHANGE IN CLIMATIC CONDITIONS" message card + red-flag card B5.14.4(a)(iv). | TEXT | 2026 | — | FIA B Iss. 09 | — |
-| C13-S22 | 6 Manage · 12:30 | 2022 vs 2026 parts table: allocation & penalties vs cost cap. | DATA | 2022/2026 | — | Reference book; FIA B Iss. 09, D Iss. 08 | — |
-| C13-S23 | 7 Belief-breaker · 13:20 | ASK–CARRY–CONVERT chain with Milliken's long-pedal causes ticked. | DRAW | — | — | Milliken *RCVD* p.750 (text) | — |
-| C13-S24 | 8 Drill · 14:00 | "Worksheet — Chapter 13 · 5 minutes". | TEXT | — | — | — | — |
+| C13-S17 | 6 Read · 9:50 | Hungaroring 2021 vs 2022 comparison: −26 m · −0.15 s · +0.2 g · T12 pedal 115 → 143 kg. | DATA | 2021/2022 | — | Brembo data in reference book | — |
+| C13-S18 | 6 Manage · 11:20 | Rear wheel with three braking sources; MGU-K crossed out under safety car. | DRAW | — | — | — | — |
+| C13-S19 | 6 Manage · 12:00 | C10.8.3(d) text card: "except for driving of the car". | TEXT | 2026 | — | FIA C Iss. 21 | — |
+| C13-S20 | 6 Manage · 12:40 | Parc fermé permitted-work card (Appendix B2 1.1, 1.2, 2.8; B3.5.4). | TEXT | 2026 | — | FIA B Iss. 09 | — |
+| C13-S21 | 6 Manage · 13:05 | "CHANGE IN CLIMATIC CONDITIONS" message card + red-flag card B5.14.4(a)(iv). | TEXT | 2026 | — | FIA B Iss. 09 | — |
+| C13-S22 | 6 Manage · 13:35 | 2022 vs 2026 parts table: allocation & penalties vs cost cap. | DATA | 2022/2026 | — | Reference book; FIA B Iss. 09, D Iss. 08 | — |
+| C13-S23 | 7 Belief-breaker · 14:20 | ASK–CARRY–CONVERT chain with Milliken's long-pedal causes ticked. | DRAW | — | — | Milliken *RCVD* p.750 (text) | — |
+| C13-S24 | 8 Drill · 15:15 | "Worksheet — Chapter 13 · 5 minutes". | TEXT | — | — | — | — |
+| C13-S26 | 6 Read · 8:40 | The Montréal 2022 card with a "1 · 2 · 3" reading guide: (1) circle the big stops — T01 2,491 kW · T08 2,409 kW · T10 2,414 kW · T13 2,493 kW, all 4.8 g. | DATA | 2022 | — | Brembo 2022 Canada data as reproduced in the reference book — **rebuild in course style** | — |
+| C13-S27 | 6 Read · 9:00 | Step 2 "odd one out": T02 row highlighted — 155→73 km/h · 2.7 g · 90 kg · 584 kW — beside a small downforce-vs-speed curve (low speed = little downforce). | DATA | 2022 | — | Brembo 2022 via reference book | — |
+| C13-S28 | 6 Read · 9:20 | Step 3: a straight lap line with seven braking ticks; the gaps between ticks shaded green and labelled "cooling time". | DRAW | — | — | — | — |
+| C13-S29 | 6 Read · 10:05 | Table, Hungaroring stopping time 2021 → 2022: T02 2.48 → 2.16 s · T04 0.90 → 0.49 s · T11 0.78 → 0.22 s; plus "T02 distance 133 → 107 m". | DATA | 2021/2022 | — | Brembo data as reproduced in the reference book, pp.155–156 — **rebuild** | — |
+| C13-S30 | 6 Read · 10:20 | Card: "Hungaroring 2022 · brake effort MEDIUM · 19 % of lap braking · max −4.6 g at T01". | DATA | 2022 | — | Brembo via reference book | — |
+| C13-S31 | 6 Manage · 12:20 | Card: "Fresh synthetic fluid each weekend (it absorbs water) · reservoir sized for full piston travel at the pad wear limit". Simple drawing of a reservoir feeding extended caliper pistons. | DRAW + TEXT | — | — | Reference book Ch. 6 (text) | — |
+| C13-S32 | 7 Belief-breaker · 14:50 | Three question marks beside the ASK–CARRY–CONVERT chain: "When did it start? · after one long hard stop? · slowly over a stint?" and "wear-sensor travel unchanged → not the pads". | DRAW | — | — | — | — |
 | C13-S25 | ⚖ end card | Regulations box summary incl. 2027 C5.2.10b (10 MJ on safety-car laps). | TEXT | 2026/2027 | — | FIA B, C, D, F; 2027 C | — |
 
 **Notes for the researcher:** most freely licensed photos of sensors and brake dust are from 2010s cars — label the year. Exclude the Alpine team, garages, pit-wall screens and any visible telemetry.

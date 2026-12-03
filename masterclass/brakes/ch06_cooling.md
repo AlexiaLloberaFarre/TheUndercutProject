@@ -1,6 +1,6 @@
 # Chapter 6 — Cooling
 
-**Part II · The components** · Target length: 14–16 min (≈1,750 spoken words + demos and board work)
+**Part II · The components** · Target length: 14–16 min (≈1,850 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can explain why an F1 brake is not cooled "as much as possible" but held inside a **temperature window**, trace the air from scoop to wheel, and say what the 2026 rules allow a team to change — using three ideas: **THE WINDOW · THE AIR PATH · THE PRICE.**
 
@@ -63,7 +63,7 @@
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Number one: / **the window.** | BOARD: tick WINDOW; point at the thermometer. |
-| Let's play doctor. / Long safety car. / The engineer sees the REAR brake temperatures climbing, lap after lap — / while the car is going SLOWER. // Why? | Shelby: symptom first. ↑ on "Why?" Pause two beats. |
+| Let's play doctor. / Long safety car. / The engineer sees the REAR brake temperatures climbing, lap after lap — / while the car is going SLOWER. // Why? | Be the doctor: symptom first. ↑ on "Why?" Pause two beats. |
 | Diagnosis. / Since 2014, the motor-generator on the rear axle does part of the rear braking by harvesting energy. / Behind the safety car, it's rarely harvesting. / So the friction brakes at the rear do ALL the rear braking. / And the rear brakes are the smaller ones — / designed to share the work with the motor. / Long safety car, / rear brakes cooking. | SCREEN: "Behind SC: MGU-K rarely harvesting → rear friction brakes do all rear braking (reference book Ch. 6)". |
 | Now the window itself. / Too COLD: / below a few hundred degrees, carbon barely bites. / That's why drivers warm the brakes before the start and behind the safety car. | BOARD: blue band. |
 | Too HOT: / two things go wrong. / First, the caliper. / It holds the fluid. / If heat soaks into it and the fluid boils, / vapour forms, / and the pedal can go to the floor. | BOARD: red band. SCREEN: "Fluid boil → vapour compresses → pedal sinks (formula1-dictionary.net)". |
@@ -73,16 +73,17 @@
 | How fast does heat arrive? / Let's estimate one stop. / Montréal 2022, the final chicane: / three-twenty-nine down to one-forty-two kilometres an hour / in under two seconds. | BOARD: "T13 2022: 329 → 142 km/h, 1.88 s (Brembo)". |
 | Take a 2026 car at about seven hundred and seventy kilos — / that's my assumption: the 724-kilo minimum plus tyres. / The kinetic energy it loses: / about two-point-six megajoules. | BOARD: "½ × 770 × (91.4² − 39.4²) ≈ 2.6 MJ". |
 | Now the worst case: / ALL of it goes into four discs of about one-point-one kilos each. / With a heat capacity of roughly one kilojoule per kilo per degree — / a round number I'm assuming for this estimate — / the discs would rise about six hundred degrees. / In one stop. | BOARD: "ΔT ≈ 2.6 MJ ÷ (4.4 kg × 1,000 J/kg·K) ≈ 600 °C (upper bound)". |
-| In reality, drag, the engine and the motor take part of that energy, / and the pads and air take some of the heat. / So it's an upper bound. / But it tells you the scale: / one stop can push a disc across most of its window. / Seven stops a lap. / The cooling has to bring it back down / before the next one. | Hormozi damaging admission: name the limits of the estimate. |
+| In reality, drag, the engine and the motor take part of that energy, / and the pads and air take some of the heat. / So it's an upper bound. / But it tells you the scale: / one stop can push a disc across most of its window. / Seven stops a lap. / The cooling has to bring it back down / before the next one. | Damaging admission: name the limits of the estimate. |
 | **Key take-out: cooling isn't about making the brake cold. It's about keeping it inside the window — every stop, every lap.** | Amplify. |
 
-### Item 2 — THE AIR PATH (7:30–10:30)
+### Item 2 — THE AIR PATH (7:30–10:45)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Number two: / **the air path.** | BOARD: tick AIR PATH; trace green arrows on the corner. |
 | Follow the air. / In through the **scoop**, on the inside of the wheel. / Into the **drum** — the shroud wrapped around the brake. / Over the faces of the disc, / and INTO the cooling holes that run radially through it. / Through the caliper's cooling passages. / Then out — through the upright and the wheel. | PACE− · trace each step on the board. SCREEN: "Scoop → drum → disc faces + radial holes → caliper → out via upright & wheel". |
 | Milliken said it plainly thirty years ago: / duct the air to the EYE of the disc — the centre — / and take it from a high-pressure area. / And: / *"As the front brakes do most of the work, cooling them is most important."* | SCREEN quote: Milliken & Milliken, *Race Car Vehicle Dynamics*, p.751. |
+| So a quick question for you. / If you had only a little air to share, / which brakes would get it — / front or rear? // The front. / They do most of the work. / But don't forget the safety car from a minute ago: / when the motor stops helping, / the rear can cook too. / So "most important" never means "only". | ↑ on "front or rear?" — pause two beats. ↓ on "only". |
 | The disc is half of the cooling system. / More holes means more surface for the air to touch. / Two hundred in 2008. / Six hundred in 2012. / A thousand in 2014. / About fourteen-fifty by 2018. | SCREEN: Brembo hole-count timeline (rebuilt as a graphic). |
 | What made the jump possible? / In 2017 the maximum disc thickness went from twenty-eight to thirty-two millimetres. / More thickness, more room for holes. / At the 2018 Mexican Grand Prix, / a new Brembo disc ran with seven rows of holes in a chevron pattern — / about fourteen hundred holes. / Why Mexico? / Altitude. / Thin air cools worse. / The perfect test. | SCREEN: "2017: 28 → 32 mm · Mexico 2018: 7-row chevron, ~1,400 holes (formula1-dictionary.net)". ↑ on "Why Mexico?" |
 | There's a limit, of course. / Every hole removes material that carries load. / Brake makers have always traded cooling against the disc's strength. / And the rules set a minimum hole size: / three millimetres from 2022. / Two-point-five millimetres in 2026. | SCREEN: "Min cooling-hole Ø — 2022: 3 mm → 2026: 2.5 mm (C11.3.4)". |
@@ -90,7 +91,7 @@
 | There are two exceptions in the 2026 sporting rules. / If the FIA declares a "change in climatic conditions", / the scoop and the internal cooling ducts may be changed. / And during a race suspension under the red flag, / teams may change the air ducts around the brakes. | SCREEN: "Section B Iss.09 — App. B2 item 3.1; B5.14.4(a)(iv)". |
 | **Key take-out: the air path is scoop, drum, disc, caliper, out — and you choose it before the race, not during it.** | Amplify. |
 
-### Item 3 — THE PRICE (10:30–13:00)
+### Item 3 — THE PRICE (10:45–13:30)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -101,32 +102,33 @@
 | 2026 closes most of that. / The drum's geometry is prescribed. / The scoop inlet and outlet are each limited — / fifteen thousand square millimetres at the front, / ten thousand at the rear. / Air that goes in the scoop must come out of the scoop outlet. / No net flow through a 155-millimetre circle at the hub — / so no "blowing" the hub. / Features meant to change the rim's heat transfer: not permitted. / And any device whose purpose or effect is to heat the wheels, hubs or brakes — / or to keep them warm — / is prohibited. | PACE+ through the list, then PACE− on the last line. SCREEN (one rule per line): "C3.14.2 drum geometry · C3.16.6/7 front 15,000 mm² · C3.16.16/17 rear 10,000 mm² · C3.15.5(b) no flux through Ø155 mm · C10.7.2(k) rim heat-transfer features banned · C10.8.3(d) no heating or heat retention". |
 | But there's still freedom INSIDE the drum. / The operational rules let teams develop cooling parts inside the drum and scoop / when the purpose is only cooling. / And wind-tunnel tests done solely to develop the brakes / don't count as restricted aero testing. | SCREEN: "Section F Iss.11 — F4.4 (drum/scoop cooling development) · F4.5.4 (brake-only wind tunnel)". |
 | And 2027 already moves the line: / the front scoop opening grows to eighteen thousand square millimetres. | SCREEN: "2027 C3.16.6/7: front 18,000 mm²". |
+| Let's read that like engineers. / Fifteen thousand to eighteen thousand. / That's twenty per cent more opening at the front. / What does a team gain? / More air to the brakes that do most of the work. / And what does it pay? // Drag — / if it uses all of it. / The rule gives the OPTION. / The engineer still chooses how much to take. | BOARD: "15,000 → 18,000 mm² = +20 % (2027, front)". ↑ on "what does it pay?" ↓ on "chooses". |
 | **Key take-out: cooling costs drag — and in 2026 the rules decide the shape, so the engineering moves inside the drum.** | Amplify. |
 
-## Beat 7 — Belief-breaker (13:00–13:45)
+## Beat 7 — Belief-breaker (13:30–14:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | What do most people think? / *"The coolest brake is the best brake."* | ↑ |
 | Why is it wrong? / Too cold, carbon doesn't bite. / Too much air, more oxygen, more drag. / And there's a subtler one: / Milliken points out that when the front and rear friction materials respond differently to temperature, / the BRAKE BALANCE can shift as they heat up. | SCREEN: "Milliken RCVD p.396 item 19 — brakes heat as the car slows; balance can change as lining μ changes with temperature". |
 | What's true? / **The best brake is the one that stays in its window — at both ends of the car.** / The proof: / teams run different disc specs and ducts at every track. / If colder were always better, / there'd be one spec: the biggest. | BOARD: circle the green band. ↓ |
-| Damaging admission: / the energy coming in is easy to estimate — we just did it. / The heat going OUT is hard. / Air flow, radiation, conduction into the hub and the caliper. / That's why teams lean on simulation and track data, / not a calculation on a whiteboard. | Calm. Hormozi: limits of the model. |
+| Damaging admission: / the energy coming in is easy to estimate — we just did it. / The heat going OUT is hard. / Air flow, radiation, conduction into the hub and the caliper. / That's why teams lean on simulation and track data, / not a calculation on a whiteboard. | Calm. Admit the limits of the model. |
 
-## Beat 8 — Drill (13:45–14:45)
+## Beat 8 — Drill (14:15–15:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Pen. / Five minutes. / Your worksheet. | SCREEN: "Worksheet — Chapter 6 · 5 minutes". |
 | One: / repeat my energy estimate for the Montréal hairpin. / Two: / place five symptoms on the thermometer — too cold, or too hot. / Three: / which two 2026 rules changed what a team can do with brake heat? // Write it down. | PACE− · ↓ |
 
-## Beat 9 — Amplify and re-hook (14:45–15:15)
+## Beat 9 — Amplify and re-hook (15:15–15:45)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | The line to keep: / **"Cooling is a window, not a target."** / Once more: / a window, / not a target. | Repeat slower. |
 | Now remember the safety car. / The rear brakes overheated because the motor stopped helping. / Which means the rear braking is shared — / between a motor and a friction brake — / in proportions that change every single corner. / Who manages that, in milliseconds? / Brake-by-wire. / Chapter seven. | Re-hook into Chapter 7. ↑ on "Who manages that". |
 
-## Beat 10 — Recap and Now (15:15–15:50)
+## Beat 10 — Recap and Now (15:45–16:20)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|

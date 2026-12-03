@@ -52,7 +52,7 @@
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | *"A good engineer knows all the answers."* | SCREEN: the claim. |
-| No. / A good engineer knows which QUESTION to ask, / which number answers it, / and who has already solved it before. / The best engineers I've worked with / ask the most questions. | Shelby/Hormozi: curiosity. HANDS: open palms. |
+| No. / A good engineer knows which QUESTION to ask, / which number answers it, / and who has already solved it before. / The best engineers I've worked with / ask the most questions. | Curiosity over certainty. HANDS: open palms. |
 | **You don't need every answer. You need a method.** | Amplify. |
 
 ## Beat 6 — The weekend
@@ -76,13 +76,18 @@
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Stage two: / **REACT.** / Three events. / For each one: / pause, / decide, / then hear what I'd do. | BOARD: tick REACT. |
-| **Event A. Friday, first practice, out-lap.** / Driver: *"The pedal is long."* / ⏸ PAUSE. / What do you check, in what order? | Shelby: symptom first. SCREEN: "Event A · 2 minutes". |
+| **Event A. Friday, first practice, out-lap.** / Driver: *"The pedal is long."* / ⏸ PAUSE. / What do you check, in what order? | Be the doctor: symptom first. SCREEN: "Event A · 2 minutes". |
 | Walk the chain. / Ask: is anything binding at the pedal or balance bar? / Carry: air in the fluid? / Boiled fluid? / Hoses swelling? / Convert: a caliper flexing, / or a disc running out of true and knocking the pads back. / And here's where Chapter 13 helps: / the wear sensor measures piston travel. / If the pistons suddenly have further to travel / and the wear trend didn't predict it, / you're looking at knock-back or air — / not wear. | BOARD: ASK–CARRY–CONVERT chain with ticks. SCREEN: "Milliken *RCVD* p.750 + LVDT piston-stroke trend". |
+| And one more question for the driver, before any data: / was it long from the very first stop, / or is it getting longer lap by lap? // Which would worry you more? | ↑ on the question. Pause two beats. |
+| Long from the first stop points you to something already there when the car left the garage — / air, or a fitting. / Getting longer lap by lap points you to something that grows with heat — / like the fluid starting to boil. / The question halves your search / before you open a single trace. | BOARD: two arrows from "long pedal": "from stop 1" → air · fitting; "growing" → heat · boiling. ↓ |
 | **Event B. Sunday, lap 30. Safety car, five laps.** / Driver: *"Rears are getting hot."* / ⏸ PAUSE. / Three decisions: / what do you ask the driver to do now, / what do you watch, / and what do you say before the restart? | SCREEN: "Event B · 2 minutes". |
 | Now: balance forward, towards the cooler axle. / Watch: the rear temperature trend, lap by lap. / Before the restart: / the brakes and tyres must be warmed by driving — / no device may heat the brakes. / And from the moment the safety-car lights go out, / no erratic acceleration or braking. | SCREEN: "Bias to cooler axle (reference book p.169) · C10.8.3(d) · B5.13.6". |
+| Why the rears, and not the fronts? / You already know this one. / Behind the safety car the MGU-K is rarely harvesting, / so the hydraulic rear brakes do all the rear braking — / with the smaller calipers / and very little air to cool them. / And moving the balance forward puts more of the work on the fronts, / so watch the front temperatures too. / You never fix one axle by forgetting the other. | Callback to Chapter 13. SCREEN: "Safety car: MGU-K rarely harvesting → hydraulic rears do all the work (reference book Ch. 6)". ↓ |
 | And a 2027 twist for you to think about: / from 2027, the MGU-K may harvest up to ten megajoules on a safety-car lap. / More harvesting behind the safety car / could mean less work for the hydraulic rear brakes. / Same event. / Possibly a different answer. / **That's why you re-read the rules every season.** | SCREEN: "2027 C5.2.10b — 10 MJ Recharge on safety-car laps". Amplify. |
 | **Event C. Sunday morning. Ten degrees colder than qualifying.** / Your brakes will run cooler. / Maybe below the window. / ⏸ PAUSE. / Can you change the cooling? | SCREEN: "Event C · 2 minutes". ↑ |
 | It depends on ONE message. / Without it, the car is in parc fermé: / no change to the set-up. / If the FIA sends "CHANGE IN CLIMATIC CONDITIONS", / the scoop and the internal cooling ducts may be changed / until the race starts. / So: prepare the reduced-cooling option on Saturday night — / and be ready to fit it only if that message arrives. | SCREEN: "B3.5.3 · Appendix B2 item 3.1". |
+| And if the message never comes? // What's left? | ↑ Pause two beats. |
+| The ducts stay as they are. / You manage with what the rules still allow. / The driver brings heat in by using the brakes on the way to the grid — / driving is the only heater the rules permit. / And if one axle is colder than the other, / the balance can send more of the work to it — / Event B in reverse. / Then you watch the temperature trend over the first laps, / and you tell the driver what you see. | SCREEN: "C10.8.3(d) — heating only by driving the car". |
 | **Key take-out: every reaction has three parts — what you do now, what you watch, and what the rules let you do next.** | Amplify. |
 
 ### Stage 3 — BRIEF (13:30–17:00)
@@ -90,13 +95,15 @@
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Stage three: / **BRIEF.** / The race engineer has sixty seconds for you. / Not sixty minutes. | BOARD: tick BRIEF. |
-| Here's the wrong way. / *"So, um, we looked at the data from FP2, and the rear temps were a bit high in sector two, but then again the fronts were OK, and the weather might change, and we've got a couple of options on the ducts, and…"* | Vinh: wrong first. PACE+, flat tone, eyes wandering. |
+| Here's the wrong way. / *"So, um, we looked at the data from FP2, and the rear temps were a bit high in sector two, but then again the fronts were OK, and the weather might change, and we've got a couple of options on the ducts, and…"* | Wrong first, then right. PACE+, flat tone, eyes wandering. |
 | Did you notice? / Forty words, / no decision, / no number. / The race engineer still doesn't know what you want. | ↑ "Did you notice?" then ↓ |
 | Now the right way. / Five boxes. / **H-N-R-R-A.** | BOARD: fill in the five boxes. |
-| **H — Hook.** One line that says why this matters. / **N — Number.** The one figure that proves it. Facts, not adjectives. / **R — Recommendation.** What I would do — "how I", in full stops. / **R — Risk.** What happens if I'm wrong, and how we'd see it. / **A — Ask.** The one decision I need from you. | SCREEN: "Hook — Sharran / Vinh · Number — Sharran · Recommendation — Hormozi / Shelby · Risk — Hormozi · Ask — Shelby". |
+| **H — Hook.** One line that says why this matters. / **N — Number.** The one figure that proves it. Facts, not adjectives. / **R — Recommendation.** What I would do — "how I", in full stops. / **R — Risk.** What happens if I'm wrong, and how we'd see it. / **A — Ask.** The one decision I need from you. | SCREEN: "Hook — number or contrarian line · Number — define it as a number · Recommendation — 'how I', in full stops · Risk — admit the limit · Ask — one action". |
 | Listen. | Square to camera. Talk in full stops. |
 | *"Rear brakes are our limit for the race. / In FP2 the rear discs ended each long run hotter than they started. / I recommend one click forward on the starting balance and the current duct. / The risk: more front locking at the hairpin — we'll see it in the wheel-speed data within two laps. / I need a yes on the balance change before the car goes to the grid."* | ≈ 60 words, ≈ 25 seconds. Slow. ↓ at the end of each sentence. |
 | Five sentences. / One decision. / The race engineer can say yes or no — / and that's the point. | ↓ |
+| Let's take it apart. / The hook: / "Rear brakes are our limit for the race." / Eight words, / and the race engineer knows what this is about. / The number: / discs ending each long run hotter than they started — / a trend, / exactly what Chapter 13 told you to watch. / The recommendation: / one click, / one direction. / The risk: / named, / with the place you'd see it, / and how soon. / The ask: / a yes, / with a deadline. | BOARD: draw a line from each sentence to its box. PACE− |
+| If you only had thirty seconds, / which box would you drop? // Not the ask. / Without the ask, / it's a report. | ↑ on the question, ↓ on "report". |
 | ⏸ PAUSE. / Now write YOUR brief / for Event C. / Sixty seconds. / Then read it out loud, / and time it. | SCREEN: "Brief · 5 minutes · read aloud · time it". |
 | **Key take-out: if they can't decide after your brief, you didn't brief — you reported.** | Amplify. |
 
@@ -107,7 +114,8 @@
 | What do people think? / *"Engineering is about being right. Communication is extra."* | ↑ |
 | Why is that wrong? / Because a correct recommendation / that nobody understands in time / doesn't change the car. | |
 | What's true? / In a race weekend, / your analysis only counts / when it becomes a decision someone else can make. / **The brief IS the engineering — delivered.** | Amplify. |
-| Damaging admission: / sixty seconds simplifies. / It hides uncertainty. / So keep the detail in writing — / the data, the assumptions, the options — / and let the brief point to it. | Hormozi: admit the limit. ↓ |
+| Proof? / Event C. / The right duct option, ready on Saturday night, / is worth nothing / if nobody says yes before the race starts. | ↓ |
+| Damaging admission: / sixty seconds simplifies. / It hides uncertainty. / So keep the detail in writing — / the data, the assumptions, the options — / and let the brief point to it. | Admit the limit. ↓ |
 
 ## Beat 8 — Your next team: my playbook (17:45–20:15)
 
@@ -133,7 +141,7 @@
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
-| Fourteen chapters, in one breath. / What it is: force, heat, control — ask, carry, convert. / The components: pedal box and hydraulics, calipers, discs and pads, cooling, brake-by-wire, and a rear axle that harvests energy. / Performance: energy and power, the tyre that really decides, load transfer and balance. / Operation: the driver's shape, turn and switch — and the trackside work of measuring, reading and managing. | One breath — Vinh's recap. BOARD: the four parts of the course. |
+| Fourteen chapters, in one breath. / What it is: force, heat, control — ask, carry, convert. / The components: pedal box and hydraulics, calipers, discs and pads, cooling, brake-by-wire, and a rear axle that harvests energy. / Performance: energy and power, the tyre that really decides, load transfer and balance. / Operation: the driver's shape, turn and switch — and the trackside work of measuring, reading and managing. | One-breath recap. BOARD: the four parts of the course. |
 | Your one action, starting tomorrow: / write five quiz questions from Article C11. / Answer them before breakfast, / every day for a week. / By Friday, / you'll know the brake regulations better than most people in the paddock. | ↓ · end on the face. |
 | *Thank you for building this with me.* | *Italics*. Hold two beats. |
 
@@ -178,7 +186,7 @@
 - F1 technical reference, Ch. 6 "Brakes": safety-car rear overheating; bias to the cooler axle (p.169); 2022 rules and allocation.
 - Milliken & Milliken, *Race Car Vehicle Dynamics* (SAE, 1995): p.396 items 18, 19, 21; p.750 (long/soft pedal causes); p.751 (balance procedure).
 - Presenter's own playbook, "F1 Playbook when entering a team" (seven points), presented in general terms.
-- Communication structure: H-N-R-R-A built from the course's five playbooks (Sharran Srivatsaa, Vinh Giang, Alex Hormozi, Shelby Sapp, Emma Grede).
+- Communication structure: H-N-R-R-A, built from the course's communication techniques (number hook, define it as a number, "how I" in full stops, admit the limit, one action).
 - FIA 2026 F1 Regulations, Sections B (Issue 09), C (Issue 21), D (Issue 08); 2027 Sections B (Issue 01) and C (Issue 04).
 
 **Notes:** the 800 kg mass in Task 1 is a round-number assumption for the exercise, not a regulation value.

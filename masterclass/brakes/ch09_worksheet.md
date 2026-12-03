@@ -31,6 +31,10 @@ c) Brembo says 122 m. Is that possible? Why is it shorter than (a)?
 
 ______________________________________________
 
+### Bonus (optional, 1 min)
+
+Split T13's speed loss into two equal halves: 338 → 235.5 → 133 km/h. What share of ΔKE is in the top half? ______ %
+
 ### One line to keep
 
 "Energy tells you ______. Power tells you ______. The envelope tells you ______."
@@ -49,6 +53,8 @@ c) P = F × v: speed is highest at the start, and deceleration (force) is near i
 **Q3.** a) (93.9 + 36.9) ÷ 2 × 2.09 ≈ **137 m**
 b) 7,451 ÷ (2 × 5 × 9.81) ≈ **76 m**
 c) **Yes**: 122 m lies between 76 m (impossible-to-beat constant 5 g) and 137 m (uniform deceleration). It is shorter than (a) because deceleration is highest at the start, where downforce is greatest, so the car sheds speed early.
+
+**Bonus.** 235.5 ÷ 3.6 = 65.4 m/s · top half 400 × (8,815 − 4,279) ≈ 1.81 MJ · bottom half 400 × (4,279 − 1,365) ≈ 1.17 MJ → top half ≈ **61 %** of 2.98 MJ. Same speed lost, more energy at the top.
 
 **One line:** "…**how much** … **how fast** … **how close**."
 

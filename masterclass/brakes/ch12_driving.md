@@ -1,6 +1,6 @@
 # Chapter 12 — Driving the brakes
 
-**Part IV · Driving and operating it** · Target length: 13–15 min (≈1,650 spoken words + demos and board work)
+**Part IV · Driving and operating it** · Target length: 14–16 min (≈1,900 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can sketch what a racing driver does with the brake pedal through one corner, explain *why* each phase looks the way it does, and say which tools the driver has — and doesn't have — to control it: **SHAPE · TURN · SWITCH.**
 
@@ -56,7 +56,7 @@
 
 ## Beat 6 — Three ideas
 
-### Item 1 — SHAPE (4:30–7:30)
+### Item 1 — SHAPE (4:30–8:30)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -75,7 +75,7 @@
 | So which phase do you think costs the most lap time when it goes wrong? // Most people say phase two. / Very often it's phase three: / a sudden release, or a last-second extra dab, / unsettles the car right at turn-in — / and the driver has to slow down even more to catch it. | ↑ on the question. Pause two beats. SCREEN: "Turn-in is one of the moments most sensitive to sudden weight transfer (formula1-dictionary.net, Advanced Braking Technique)". |
 | **Key take-out: an F1 braking trace is fat at the start and tapered at the end — because the downforce is.** | Amplify: "Write that down." |
 
-### Item 2 — TURN (7:30–10:30)
+### Item 2 — TURN (8:30–11:45)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -90,7 +90,7 @@
 | But it's a fine line. / Too much brake into the turn, / and the front tyres have nothing left for cornering: / heavy understeer. / Too little front bias — balance close to neutral — / and the rear tyres lock as they go light, / and the car spins / like a handbrake turn. // Where would you rather be, / as the engineer setting the balance? | SCREEN: "Too much trail braking → understeer · near-neutral bias → rear lock and spin (formula1-dictionary.net, Advanced Braking Technique)". ↑ on the question. |
 | **Key take-out: the brakes don't only slow the car. They steer it — by moving load and by sharing the tyre's budget.** | Amplify. |
 
-### Item 3 — SWITCH (10:30–13:00)
+### Item 3 — SWITCH (11:45–14:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -105,7 +105,7 @@
 | [YOUR STORY — optional, 20 s: a lesson about switch design, labelling or procedures — in general terms, no team detail.] | *Italics*. |
 | **Key take-out: the driver has two tools — the left foot and the balance switch. Both are only as good as the procedure around them.** | Amplify. |
 
-## Beat 7 — Belief-breaker (13:00–14:00)
+## Beat 7 — Belief-breaker (14:15–15:30)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -114,21 +114,21 @@
 | What's true? / The fast driver brakes with the right SHAPE: / hardest when the downforce is highest, / tapering as it falls, / trailing into the turn / with the balance set for that corner. / And it changes every lap. / Follow another car closely, / and the car ahead takes away some of your downforce — / so your braking point and your pressure must change. / A gust of wind, / oil or dirt on the line, / tyres going off: / the shape adapts. / Even road-driving coaches say the best drivers / have always used noticeably LESS brake wear than their rivals. / Less is more. | SCREEN: "'The best racing drivers have always had noticeably less brake wear than their rivals' (formula1-dictionary.net, Braking Technique)". |
 | Damaging admission: / we can measure pressure, / temperature, / slip, / g. / We can't measure feel. / The driver feels the edge through the pedal and the wheel / before any sensor shows it. / Our job is to make that feel consistent. | Admit the model's limit. ↓ |
 
-## Beat 8 — Drill (14:00–15:00)
+## Beat 8 — Drill (15:30–16:30)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Pen. / Five minutes. / Three jobs on your worksheet. | SCREEN: "Worksheet — Chapter 12 · 5 minutes". |
 | One: / sketch the pedal-pressure trace for a heavy stop from three hundred to a hairpin — / and mark where downforce is highest. / Two: / on a friction circle with an eleven-hundred-pound limit, / the driver is braking at six hundred. / How much cornering force is left? / Three: / three driver comments — / you decide: balance forward, or back? // Write it down. | PACE− |
 
-## Beat 9 — Amplify and re-hook (15:00–15:30)
+## Beat 9 — Amplify and re-hook (16:30–17:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | The line to keep: / **"The brakes don't only stop the car. They steer it."** / Once more: / they steer it. | Repeat slower. |
 | Now: / what does the engineer on the pit wall actually SEE / while the driver does all this? / Next chapter, / we go trackside — / temperatures, wear, circuit data, / and what you're allowed to touch / once the car is in parc fermé. | Re-hook into Chapter 13. ↑ on "allowed to touch". |
 
-## Beat 10 — Recap and Now (15:30–16:10)
+## Beat 10 — Recap and Now (17:00–17:40)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|

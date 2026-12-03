@@ -84,7 +84,7 @@
 | That's about a quarter. // The other three quarters? / Aero drag, / engine braking, / and the friction brakes. / The friction brakes are still doing the heavy lifting. | ↓ · PACE− |
 | Now the whole lap. / In 2022, Montréal had seven braking zones / adding up to about thirteen seconds of braking. / Thirteen seconds at three-fifty kilowatts: / about four-and-a-half megajoules. | BOARD: "Σ braking ≈ 13.0 s × 350 kW ≈ 4.6 MJ". |
 | But the limit is eight-point-five. / So where does the rest come from? // The rule itself tells you: / the FIA sets the limit from the energy available / "under braking AND in partial load". / Partial load: / harvesting when the driver isn't at full throttle. | SCREEN: "C5.2.10(i) — '…harvested per lap attributable under braking and in partial load…'". ↑ on "where does the rest come from?" |
-| Damaging admission: / this is a napkin estimate. / I used 2022 braking times and an assumed mass. / 2026 cars brake differently, / and the FIA's own vehicle assumptions — in its document DOC-034 — / are what set each event's limit. / But the ORDER of magnitude is solid: / the motor is a partner to the brakes, / not a replacement. | Hormozi: limits of the model. SCREEN: "Assumptions: 770 kg · 2022 times · full power for the whole zone". |
+| Damaging admission: / this is a napkin estimate. / I used 2022 braking times and an assumed mass. / 2026 cars brake differently, / and the FIA's own vehicle assumptions — in its document DOC-034 — / are what set each event's limit. / But the ORDER of magnitude is solid: / the motor is a partner to the brakes, / not a replacement. | Admit the limits of the model. SCREEN: "Assumptions: 770 kg · 2022 times · full power for the whole zone". |
 | **Key take-out: even at 350 kilowatts, the motor catches only a fraction of a big stop. The friction brakes still convert most of it to heat.** | Amplify. |
 
 ### Item 3 — THE CONSEQUENCES (10:30–13:00)
@@ -92,7 +92,7 @@
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Number three: / **the consequences** for the brakes. | BOARD: tick CONSEQUENCES. |
-| Let's play doctor. / *"The brake balance feels different in the same corner, from one lap to the next."* // Where do you look? | Shelby: symptom first. Pause. |
+| Let's play doctor. / *"The brake balance feels different in the same corner, from one lap to the next."* // Where do you look? | Be the doctor: symptom first. Pause. |
 | At the energy. / Was the lap's Recharge limit already reached? / Is the battery at the top of its four-megajoule window? / If the motor harvests less, / brake-by-wire must make up the difference with friction — / and any error in that blend / is felt as a change in balance. | SCREEN: "Check: Recharge used this lap · state of charge · BBW blend". |
 | Consequence one: / the rear friction brakes see a WIDER range of work. / Sometimes the motor takes a big share. / Sometimes — behind the safety car, or with a full battery — / it takes almost none. / The brakes must be designed for the worst case. / That's exactly why the 2,500-newton-metre rule exists. | BOARD: a wide red bar labelled "rear friction work: min ↔ max". |
 | Consequence two: / heat. / Remember chapter six: / when the motor stops helping, the rear brakes overheat. / A bigger motor makes the difference between "helping" and "not helping" bigger. | |
