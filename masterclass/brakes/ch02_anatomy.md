@@ -155,7 +155,7 @@
 | CARRY | C8.2.1 | The brake system is controlled by the FIA Standard ECU. | Current |
 | CARRY | C5.2.10 | Recharge (ERS-K harvesting) ≤ 8.5 MJ per lap; may be reduced to 7 MJ at some events. | **Changed in 2026** (reduced value was 8 MJ in Issue 11) |
 | CONVERT | C10.6.1 | The upright reacts the caliper loads. | Current |
-| CONVERT | C11.2 | Callipers aluminium (C15.2.1.b); ≤ 3 attachments; 1–4 pairs of opposing pistons; circular pistons. | Unchanged · **2027: aluminium rule restated in C15.3.7** |
+| CONVERT | C11.2 | Callipers aluminium (C15.2.1.b); ≤ 3 attachments; 1–4 pairs of opposing pistons; circular pistons. | Unchanged · **2027: C11.2.2 refers to new C15.3.7 (same aluminium requirement)** |
 | CONVERT | C11.3 | One disc per wheel at wheel speed; ≤ 34 mm thick; Ø 325–345 mm front, 260–280 mm rear; cooling holes ≥ 2.5 mm; 1–2 opposing pad pairs. | Unchanged |
 | CONVERT | C15.4 | Friction materials: carbon-carbon or ceramic matrix composites. | Current |
 | CONVERT | C3.14.2, C3.16 | Prescribed drum geometry; scoop apertures ≤ 15,000 mm² front, ≤ 10,000 mm² rear. | **2027: front scoop 18,000 mm²** |

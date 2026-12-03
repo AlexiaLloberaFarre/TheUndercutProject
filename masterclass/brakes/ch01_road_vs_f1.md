@@ -169,7 +169,7 @@
 | Friction materials | C15.4(b)(c) | Ceramic matrix composites and carbon-carbon composites may be used for friction materials. | Current 2026 text |
 | Disc size | C11.3.2–3 | Max 34 mm thick; diameter 325–345 mm front, 260–280 mm rear. | Unchanged |
 | ERS-K power | C5.2.7 | ERS-K electrical power ≤ 350 kW. | **2027: 375 kW** (2027 C5.2.7) |
-| Callipers | C11.2.2 → 2027 C15.3.7 | Callipers must be aluminium. | **2027: rule moves to C15.3.7** |
+| Callipers | C11.2.2 → 2027 C15.3.7 | Callipers must be aluminium. | **2027: C11.2.2 now refers to a new C15.3.7, which holds the same aluminium requirement** |
 
 **History box (not current rules):** ABS raced in 1993 (Williams FW15C) and has been banned since electronic driver aids were outlawed from 1994.
 

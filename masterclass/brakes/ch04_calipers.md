@@ -134,7 +134,7 @@
 | Topic | Article | What it says | Status |
 |---|---|---|---|
 | Definition | C11.2.1 | Callipers = braking-system parts outside the Survival Cell stressed by brake pressure, excluding discs, pads, calliper pistons, BBW components, hoses and fittings; attachment bolts not included. | Current |
-| Material | C11.2.2, C15.2.1.b | Aluminium only: cast 2xx/3xx/4xx/5xx/7xx; wrought 1xxx–7xxx with < 1 % lithium; or 2050, 2055, 2099. | **2027: moved to new C15.3.7** (same requirement) |
+| Material | C11.2.2, C15.2.1.b | Aluminium only: cast 2xx/3xx/4xx/5xx/7xx; wrought 1xxx–7xxx with < 1 % lithium; or 2050, 2055, 2099. | **2027: C11.2.2 refers to new C15.3.7** (same requirement) |
 | Attachments | C11.2.3 | No more than three attachments per calliper. | **Changed vs 2022 (two)** |
 | Pistons | C11.2.4, C11.2.5 | One calliper per wheel; 1 to 4 pairs of opposing pistons; circular section. | **Changed vs 2022 (max six)** |
 | Equal forces | C11.1.2 | Equal, opposing pad forces within each circuit; no asymmetric axle torque. | Unchanged |

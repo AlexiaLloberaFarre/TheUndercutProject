@@ -38,7 +38,7 @@ ______________________________________________
 
 ## Answers
 
-**Q1.** Aluminium 70 ÷ 2.7 ≈ **26 → allowed**. Titanium 114 ÷ 4.4 ≈ **26 → allowed**. Beryllium 287 ÷ 1.85 ≈ **155 → banned**. Caliper body: **C11.2.2** (with C15.2.1.b) — callipers must be **aluminium**, whatever else passes C15.1.4. (In 2027 the same rule is C15.3.7.)
+**Q1.** Aluminium 70 ÷ 2.7 ≈ **26 → allowed**. Titanium 114 ÷ 4.4 ≈ **26 → allowed**. Beryllium 287 ÷ 1.85 ≈ **155 → banned**. Caliper body: **C11.2.2** (with C15.2.1.b) — callipers must be **aluminium**, whatever else passes C15.1.4. (In 2027, C11.2.2 points to a new C15.3.7 holding the same rule.)
 
 **Q2.**
 a) 2 × π/4 × (28² + 32² + 36²) = 1.571 × 3,104 ≈ **4,876 mm²**
