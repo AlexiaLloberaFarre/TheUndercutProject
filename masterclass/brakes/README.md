@@ -56,22 +56,22 @@ Every script is a sequence of **beats**. Each beat is a two-column table:
 
 ## Chapter template
 
-Every chapter follows the same skeleton, built from five communication playbooks:
+Every chapter follows the same skeleton:
 
-| Step | What happens | Playbook |
+| Step | What happens | Technique |
 |---|---|---|
-| 0 Cold open | 10–15 s clip from the chapter, understandable on its own | Emma Grede |
-| 1 Hook | A number or contrarian claim you can show — never a question | Sharran Srivatsaa · Vinh Giang · Shelby Sapp |
-| 2 Three whys | Why it matters · why now · why listen — as facts, "how I", not "how to" | Sharran · Alex Hormozi |
-| 3 Promise + count | "Three ideas" + roadmap + one whiteboard shape | Emma · Sharran · Vinh |
-| 4 Define terms | One measurable sentence per term | Sharran |
-| 5 Kill the zombies | Clear prerequisite misconceptions up front | Hormozi · Shelby |
-| 6 Three items | Symptom → diagnosis · old thought / new thought · wrong → right · story · key take-out · hand-off | Shelby · Emma · Vinh · Sharran |
-| 7 Belief-breaker | What people think → why it's wrong → what's true → proof · plus the model's limits | Hormozi |
-| 8 Drill | Pen-and-paper exercise with an exact dose | Emma · Vinh |
-| 9 Amplify + re-hook | Repeat the line to keep; open the next loop | Emma · Shelby |
-| 10 Recap + Now | The three items in one breath · one action · hand-off | Vinh · Emma · Sharran |
-| ⚖ Regulations box | Article · issue · date · unchanged / changed in 2026 / changing in 2027 | FIA |
+| 0 Cold open | 10–15 s clip from the chapter, understandable on its own | Cold open |
+| 1 Hook | A number or contrarian claim you can show — never a question | Number / contrarian hook |
+| 2 Three whys | Why it matters · why now · why listen — as facts, "how I", not "how to" | Three whys · "how I" |
+| 3 Promise + count | "Three ideas" + roadmap + one whiteboard shape | Promise and count · one shape per idea |
+| 4 Define terms | One measurable sentence per term | Define it as a number |
+| 5 Kill the zombies | Clear prerequisite misconceptions up front | Kill the zombies · pre-empt objections |
+| 6 Three items | Symptom → diagnosis · old thought / new thought · wrong → right · story · key take-out · hand-off | Be the doctor · old thought / new thought · wrong then right · insight-story-lesson |
+| 7 Belief-breaker | What people think → why it's wrong → what's true → proof · plus the model's limits | Belief-breaker · admit the limit |
+| 8 Drill | Pen-and-paper exercise with an exact dose | Pen-and-paper device |
+| 9 Amplify + re-hook | Repeat the line to keep; open the next loop | Amplify the line · re-hook |
+| 10 Recap + Now | The three items in one breath · one action · hand-off | One-breath recap · one action now |
+| ⚖ Regulations box | Article · issue · date · unchanged / changed in 2026 / changing in 2027 | FIA documents |
 
 ## Regulations used
 

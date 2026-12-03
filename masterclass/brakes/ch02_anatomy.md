@@ -112,10 +112,10 @@
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
-| Now let's USE the map. / The driver comes on the radio: / *"The pedal is long."* / The pedal travels further than normal before the brakes bite. // Where do you look? | Shelby: symptom first. ↑ on "Where do you look?" Pause two beats. |
+| Now let's USE the map. / The driver comes on the radio: / *"The pedal is long."* / The pedal travels further than normal before the brakes bite. // Where do you look? | Be the doctor: symptom first. ↑ on "Where do you look?" Pause two beats. |
 | Walk the chain. / ASK: / is the pedal or the balance bar binding? / CARRY: / is there air in the fluid? / Has it boiled? / Are the hoses swelling under pressure? / CONVERT: / is the caliper flexing? / Or is a disc running out of true / and knocking the pads back, / so the pistons have further to travel next time? | BOARD: tick each zone as you go. SCREEN: "Long/soft pedal causes — Milliken RCVD p.750: air, hose expansion, caliper flex, disc run-out knocking pads back; boiling fluid". |
 | Same symptom. / Six possible causes. / Three zones. / **The map turns a guess into a checklist.** | ↓ |
-| Damaging admission: / this map is simplified. / A real car adds quick-disconnects, bleed nipples, cooling deflectors, extra sensors — / and every team packages it differently. / I won't show you any team's actual layout. / But every one of them / is still Ask, Carry, Convert. | Hormozi: admit the limit. Calm. |
+| Damaging admission: / this map is simplified. / A real car adds quick-disconnects, bleed nipples, cooling deflectors, extra sensors — / and every team packages it differently. / I won't show you any team's actual layout. / But every one of them / is still Ask, Carry, Convert. | Admit the limit. Calm. |
 
 ## Beat 8 — Drill (14:45–15:45)
 

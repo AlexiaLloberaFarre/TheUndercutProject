@@ -83,7 +83,7 @@
 |---|---|
 | Number two: / **HEAT.** | BOARD: tick the HEAT corner. |
 | Every time you brake, / the car's speed has to go somewhere. / It goes into HEAT. / In F1, a lot of heat, very fast, over and over again. | HANDS: rub palms together. |
-| Let's play doctor. / A driver comes on the radio on the first lap out of the pits: / *"The pedal is like a brick and the car won't stop."* // On your road car, / that means something's broken. / In F1? // Nothing's broken. // The brakes are COLD. | Shelby "be the doctor": symptom first. Pause before "Nothing's broken". ↓ |
+| Let's play doctor. / A driver comes on the radio on the first lap out of the pits: / *"The pedal is like a brick and the car won't stop."* // On your road car, / that means something's broken. / In F1? // Nothing's broken. // The brakes are COLD. | Be the doctor: symptom first. Pause before "Nothing's broken". ↓ |
 | Look at the working temperatures. / A sports-car cast-iron disc: from minus fifty / up to about five hundred degrees. / An F1 carbon-carbon disc: three hundred and fifty / up to a thousand. | SCREEN table: "Disc temperature — road −50 to 500 °C · F1 350 to 1,000 °C". |
 | Road brakes are designed to work at the temperature of a winter morning. / F1 brakes are designed to work at temperatures that would destroy a road brake. // Below their window they barely grip. / Above a thousand degrees they start to fail. | ↓ |
 | Jarno Trulli described what it feels like: / *"During the first milliseconds after pressing the brake pedal, it feels like nothing is happening."* / Then the temperature climbs about a hundred degrees / every tenth of a second. | SCREEN: quote card. Source: formula1-dictionary.net, "F1 Braking Systems". |
@@ -119,7 +119,7 @@
 | In F1, / the DRIVER decides. / By regulation. | ↓ · PACE− |
 | No booster. / No ABS — the rule says no braking system may be designed to prevent the wheels from locking. / No automatic adjustments: any change while the car is on track must come from the driver's direct physical input — / or the one tightly limited exception, the rear brake control system. / The driver sets the front-to-rear balance themselves, / often corner by corner, / from a switch on the steering wheel. | SCREEN: "C11.4.1 no anti-lock · C11.1.4 changes only by driver's direct physical input or C11.6". |
 | It wasn't always like that. / In 1993 the Williams FW15C had anti-lock brakes / — along with active suspension and traction control — / and won both championships. / From 1994, electronic driver aids were banned. / ABS has been illegal ever since. | SCREEN: "1993 Williams FW15C: ABS · banned from 1994". |
-| Here's the damaging admission. / On the road, ABS is a huge safety gain. I would never want a road car without it. / So why ban it? // Not because it's bad. // Because on a dry circuit, with a skilled driver and well-balanced brakes, / it doesn't stop the car any shorter. / Milliken says it plainly: / *"Anti-lock does not increase the stopping power of the brakes for straight-line braking."* / The FIA keeps the limit in the driver's foot / because that's where the skill lives. | Hormozi: "bad, bad, bad, but good". SCREEN quote: Milliken & Milliken, *Race Car Vehicle Dynamics*, p.753. ↓ on "skill lives". |
+| Here's the damaging admission. / On the road, ABS is a huge safety gain. I would never want a road car without it. / So why ban it? // Not because it's bad. // Because on a dry circuit, with a skilled driver and well-balanced brakes, / it doesn't stop the car any shorter. / Milliken says it plainly: / *"Anti-lock does not increase the stopping power of the brakes for straight-line braking."* / The FIA keeps the limit in the driver's foot / because that's where the skill lives. | Admit the limit: "bad, bad, bad, but good". SCREEN quote: Milliken & Milliken, *Race Car Vehicle Dynamics*, p.753. ↓ on "skill lives". |
 | One thing road and race DO agree on: / both split the hydraulics into two separate circuits. / If one fails, / the other still stops you. / In F1 the rule fixes the split: / one circuit for the front wheels, / one for the rear. | SCREEN: "C11.1.1 — one pedal, two master cylinders, front circuit + rear circuit". |
 | **Key take-out: a road car protects the driver from the limit. An F1 car hands the limit to the driver.** | Amplify. |
 
@@ -136,7 +136,7 @@
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
-| Grab a pen. / Five minutes. / Three questions on your worksheet. / You can pause me. | Emma's pen-and-paper device. SCREEN: "Worksheet — Chapter 1 · 5 minutes". |
+| Grab a pen. / Five minutes. / Three questions on your worksheet. / You can pause me. | Pen-and-paper device. SCREEN: "Worksheet — Chapter 1 · 5 minutes". |
 | One: / work out the average deceleration of the Porsche and the F1 car from a hundred to zero. / Two: / how many F1 discs would you use up in the life of ONE road-car disc? / Three: / for four rules I give you, / decide whether each one is about FORCE, HEAT or CONTROL. // Write it down. / Then come back. | PACE− · ↓ |
 
 ## Beat 9 — Amplify and re-hook (15:30–16:00)
@@ -150,7 +150,7 @@
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
-| Force, heat, control. / Force: the tyre and the air decide how hard you can stop, not the size of the brake. / Heat: a road brake works cold and lasts years; an F1 brake works hot and lasts a weekend. / Control: the road car protects you from the limit; the F1 car hands it to the driver. | In one breath — Vinh's recap. BOARD: the triangle, complete. |
+| Force, heat, control. / Force: the tyre and the air decide how hard you can stop, not the size of the brake. / Heat: a road brake works cold and lasts years; an F1 brake works hot and lasts a weekend. / Control: the road car protects you from the limit; the F1 car hands it to the driver. | One-breath recap. BOARD: the triangle, complete. |
 | Your one action: / next time you see a car parked, / look through the wheel at the brake disc. / Guess its weight. / Then remember: / the one on an F1 car weighs about a kilo — / and works at a temperature that would destroy it. | ↓ · end on the face, not the board. |
 
 ---
