@@ -1,6 +1,6 @@
 # Chapter 8 — 2026: the rear axle becomes a power plant
 
-**Part II · The components** · Target length: 13–15 min (≈1,600 spoken words + demos and board work)
+**Part II · The components** · Target length: 14–16 min (≈1,850 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can state the 2026 energy-recovery limits that touch the brakes, estimate how much of a real braking zone the motor can actually capture, and explain why a stronger motor makes the friction brakes' job **more variable, not smaller** — using three ideas: **THE LIMITS · THE ENERGY · THE CONSEQUENCES.**
 
@@ -29,7 +29,7 @@
 | Why now? / Because 2026 changed the balance completely. / The motor on the rear axle went from a hundred and twenty kilowatts in 2014 / to three hundred and fifty. / And 2027 already raises it again. | SCREEN: "2014: 120 kW → 2026: 350 kW (C5.2.7) → 2027: 375 kW". |
 | Why listen to me? / *I work in F1 as a controls engineer.* / [YOUR STORY — 15 s: one true, non-confidential observation on how energy management changed the way engineers think about braking.] | *Italics* register. ↓ |
 
-## Beat 3 — Promise and count (1:45–2:20)
+## Beat 3 — Promise and count (1:45–2:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -37,7 +37,7 @@
 | **The limits**: the five numbers in the rules. / **The energy**: how much of a real stop the motor can catch. / **The consequences**: what it all means for the friction brakes. | BOARD: label the three zones of the board. |
 | By the end, / you'll be able to do the energy maths on a napkin — / and know where it stops being reliable. | ↓ |
 
-## Beat 4 — Define the terms (2:20–3:20)
+## Beat 4 — Define the terms (2:15–3:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -47,7 +47,7 @@
 | **Megajoule.** / A million joules. / One megajoule is roughly the kinetic energy of a family car at a hundred and fifty kilometres an hour. | SCREEN: "1 MJ ≈ ½ × 1,150 kg × (41.7 m/s)²". |
 | **Kilowatt.** / Energy per second. / Three hundred and fifty kilowatts for one second / is nought-point-three-five megajoules. | BOARD: "E = P × t". ↓ |
 
-## Beat 5 — Kill the zombie (3:20–4:00)
+## Beat 5 — Kill the zombie (3:15–4:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -56,7 +56,7 @@
 
 ## Beat 6 — The three ideas
 
-### Item 1 — THE LIMITS (4:00–7:00)
+### Item 1 — THE LIMITS (4:00–6:45)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -72,7 +72,7 @@
 | What's gone? / The MGU-H. / In 2026 the turbo's turbine is the ONLY permitted way of taking energy from the exhaust. / So all the electrical recovery now comes through the rear axle. | SCREEN: "C5.3.1(2) — turbine is the sole permitted means of extracting energy from the exhaust". ↓ |
 | **Key take-out: 350 kilowatts, 8.5 megajoules a lap, a 4-megajoule battery window, 500 newton-metres — and every event can change the energy number.** | Amplify. |
 
-### Item 2 — THE ENERGY (7:00–10:30)
+### Item 2 — THE ENERGY (6:45–11:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -82,12 +82,17 @@
 | Now the motor. / Even if it harvested at the full three hundred and fifty kilowatts / for the whole one-and-a-half seconds: / nought-point-five-three megajoules. | BOARD: "350 kW × 1.51 s ≈ 0.53 MJ". |
 | Let me show you the mistake people make. / *Wrong:* "Three hundred and fifty kilowatts — that's huge — the motor must do most of the stopping." / *Right:* look at the PEAK braking power in the same data. / Brembo's figure for this stop is nearly two-and-a-half THOUSAND kilowatts. / The motor's three-fifty is about a seventh of that peak. | Wrong → right. SCREEN: "Peak braking power T01 ≈ 2,491 kW (Brembo) vs ERS-K 350 kW". HANDS: one hand high, one hand low. |
 | That's about a quarter. // The other three quarters? / Aero drag, / engine braking, / and the friction brakes. / The friction brakes are still doing the heavy lifting. | ↓ · PACE− |
+| But is it ALWAYS a quarter? / Let's walk more of the lap, stop by stop. / Same car, same assumptions, same Brembo card. / Turn eight: / three-nineteen down to one-twenty-eight. / About two-and-a-half megajoules in. / Two seconds at three-fifty: / nought-point-seven for the motor. / Again, roughly a quarter. | BOARD: start a table "Zone · v in → out · KE lost · motor max (350 kW × t)". Row: "T08: 319 → 128 km/h, 1.98 s · 2.5 MJ · 0.7 MJ". |
+| The hairpin, Turn ten. / Two-eighty-four down to sixty-three. / About two-point-three megajoules. / But this stop is LONG — / nearly two-and-a-half seconds. / So the motor could take up to nought-point-nine. / Closer to forty per cent. / Longer stops give the motor more time. | Row: "T10: 284 → 63 km/h, 2.47 s · 2.3 MJ · 0.9 MJ (≈ 38 %)". |
+| Now Turn two. / One-fifty-five down to seventy-three. / A slow corner. / Only about half a megajoule to remove. / And in one-point-six seconds, the motor could take — / about the same. // What does that tell you? | Row: "T02: 155 → 73 km/h, 1.63 s · 0.56 MJ · 0.57 MJ". ↑ on "What does that tell you?" Pause two beats. |
+| Old thought: / *"The motor takes a fixed share of the braking."* / New thought: / **the share changes with every stop.** / A quarter in the big ones. / On paper, almost everything in the small ones — / Brembo's peak power for Turn two is under six hundred kilowatts, / not two-and-a-half thousand. / And that swing, corner after corner, / is exactly what brake-by-wire has to blend. | SCREEN: "Old thought / New thought". SCREEN: "T02 peak ≈ 584 kW vs T01 ≈ 2,491 kW (Brembo 2022)". ↓ on "blend". |
 | Now the whole lap. / In 2022, Montréal had seven braking zones / adding up to about thirteen seconds of braking. / Thirteen seconds at three-fifty kilowatts: / about four-and-a-half megajoules. | BOARD: "Σ braking ≈ 13.0 s × 350 kW ≈ 4.6 MJ". |
 | But the limit is eight-point-five. / So where does the rest come from? // The rule itself tells you: / the FIA sets the limit from the energy available / "under braking AND in partial load". / Partial load: / harvesting when the driver isn't at full throttle. | SCREEN: "C5.2.10(i) — '…harvested per lap attributable under braking and in partial load…'". ↑ on "where does the rest come from?" |
+| And turn it around. / Add up all seven stops, / and the car sheds about thirteen-and-a-half megajoules of kinetic energy every lap. / The motor's ceiling under braking: / about four-and-a-half. / A third, at best. / So where do the other nine go? // Drag, / engine braking, / and the friction brakes. | BOARD: "Σ KE lost, 7 zones ≈ 13.6 MJ · motor ≤ 4.6 MJ (≈ ⅓)". ↑ on "where do the other nine go?" ↓ on "friction brakes". |
 | Damaging admission: / this is a napkin estimate. / I used 2022 braking times and an assumed mass. / 2026 cars brake differently, / and the FIA's own vehicle assumptions — in its document DOC-034 — / are what set each event's limit. / But the ORDER of magnitude is solid: / the motor is a partner to the brakes, / not a replacement. | Admit the limits of the model. SCREEN: "Assumptions: 770 kg · 2022 times · full power for the whole zone". |
 | **Key take-out: even at 350 kilowatts, the motor catches only a fraction of a big stop. The friction brakes still convert most of it to heat.** | Amplify. |
 
-### Item 3 — THE CONSEQUENCES (10:30–13:00)
+### Item 3 — THE CONSEQUENCES (11:15–13:30)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -101,7 +106,7 @@
 | And 2027 moves again: / ERS-K power to three hundred and seventy-five kilowatts, / the battery window to four-and-a-half megajoules, / and a new ten-megajoule Recharge limit on formation laps, safety-car laps and qualifying out-laps. | SCREEN: "2027 — C5.2.7 375 kW · C5.2.9 4.5 MJ · C5.2.10(b) 10 MJ on recon/formation/SC laps, quali out-laps & slow laps". |
 | **Key take-out: a stronger motor doesn't make the brakes' job smaller. It makes it more VARIABLE.** | Amplify. |
 
-## Beat 7 — Belief-breaker (13:00–13:45)
+## Beat 7 — Belief-breaker (13:30–14:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -109,21 +114,21 @@
 | Why is it wrong? / One: in a big stop the motor catches about a quarter of the energy. / Two: the harvest is capped per lap, per event, and by a four-megajoule battery window. / Three: the rules demand the rear brakes work with NO power unit at all. | Count on fingers. |
 | What's true? / **In 2026 the friction brakes are the constant. The motor is the variable.** / And the system that reconciles them, corner by corner, / is brake-by-wire. | ↓ |
 
-## Beat 8 — Drill (13:45–14:45)
+## Beat 8 — Drill (14:15–15:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Pen. / Five minutes. / Your worksheet. | SCREEN: "Worksheet — Chapter 8 · 5 minutes". |
 | One: / repeat the energy test for Montréal's final chicane. / Two: / how many stops like that, at full motor power, to reach eight-point-five megajoules? / Three: / match five numbers to five rules. // Write it down. | PACE− |
 
-## Beat 9 — Amplify and re-hook (14:45–15:15)
+## Beat 9 — Amplify and re-hook (15:00–15:30)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | The line to keep: / **"The brakes are the constant. The motor is the variable."** / Once more. | Repeat slower. |
 | That's the end of Part Two. / You now know every component — / what it is, how it works, why it's built that way. / In Part Three, we stop describing and start CALCULATING: / energy, power, deceleration — / and the g-g diagram that tells you how close a car is to its limit. / Chapter nine. | Re-hook into Part III. ↑ on "start CALCULATING". |
 
-## Beat 10 — Recap and Now (15:15–15:50)
+## Beat 10 — Recap and Now (15:30–16:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -155,7 +160,7 @@
 
 ## Sources for this chapter
 
-- Brembo braking data, Montréal 2022 (seven zones; T01 311 → 159 km/h in 1.51 s; total braking time ≈ 13.0 s), as reproduced in the reference book.
+- Brembo braking data, Montréal 2022 (seven zones; T01 311 → 159 km/h in 1.51 s, peak 2,491 kW; T02 155 → 73 km/h in 1.63 s, peak 584 kW; T08 319 → 128 km/h in 1.98 s; T10 284 → 63 km/h in 2.47 s; total braking time ≈ 13.0 s; Σ kinetic energy over the seven zones ≈ 13.6 MJ at 770 kg — own calculation), as reproduced in the reference book.
 - F1 technical reference, Ch. 6 "Brakes": rear calipers smaller due to MGU-K; rear overheating behind the SC; BBW blending.
 - formula1-dictionary.net, "Brake by Wire" and "Brake Balance": 2009 KERS; 2014 ERS-K ≈ 161 bhp (120 kW) vs ≈ 80 bhp (60 kW); "double the power for five times longer".
 - FIA 2026 F1 Regulations Sections A (Iss. 03), B (Iss. 09), C (Iss. 21), D (Iss. 08); 2027 Section C (Iss. 04).

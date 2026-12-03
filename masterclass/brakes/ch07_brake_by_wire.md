@@ -31,7 +31,7 @@
 | Why now? / Because in 2026 the motor on the rear axle can deliver up to three hundred and fifty kilowatts — / almost three times the 2014 figure. / The blending job just got much bigger. | SCREEN: "C5.2.7 — ERS-K ≤ 350 kW (2014: 120 kW)". |
 | Why listen to me? / *I work in F1 as a controls engineer* — / and brake-by-wire is, at heart, a control problem. / [YOUR STORY — 15 s: one true, non-confidential moment where a control system had to feel "invisible" to the driver.] | *Italics* register. ↓ |
 
-## Beat 3 — Promise and count (1:45–2:20)
+## Beat 3 — Promise and count (1:45–2:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -39,7 +39,7 @@
 | **WHY** it exists. / **HOW** it works. / And the **LEASH**: / how the rules stop it becoming a hidden driver aid. | BOARD: write WHY · HOW · LEASH. |
 | By the end, / you'll be able to draw it — / and argue with anyone who says "brake-by-wire is just ABS in disguise". | ↓ |
 
-## Beat 4 — Define the terms (2:20–3:20)
+## Beat 4 — Define the terms (2:15–3:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -50,7 +50,7 @@
 | **Engine braking.** / The combustion engine resisting the wheels when the driver lifts. / Another rear brake. | BOARD: grey arrow. |
 | **Rear brake control system.** / The rules' name for brake-by-wire: / a powered system that sets the pressure in the rear brake circuit. | SCREEN: "C11.6 — Rear brake control system". ↓ |
 
-## Beat 5 — Kill the zombie (3:20–4:00)
+## Beat 5 — Kill the zombie (3:15–4:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -59,7 +59,7 @@
 
 ## Beat 6 — The three ideas
 
-### Item 1 — WHY (4:00–7:00)
+### Item 1 — WHY (4:00–6:45)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -72,7 +72,7 @@
 | Notice the word: / REDUCING. / In 2014 the only extra hardware the rule required was a valve that could bleed pressure OUT of the rear circuit, / back to the fluid tank. / It could take braking away. / It could never add it. / That's why the 2014 system is often described as only "partially" by-wire. | SCREEN: "2014: rear-circuit valve could only bleed excess pressure back to the tank". ↓ |
 | **Key take-out: brake-by-wire exists because the rear axle got a second, variable brake — and the driver can't balance it alone.** | Amplify. |
 
-### Item 2 — HOW (7:00–11:15)
+### Item 2 — HOW (6:45–10:45)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -92,7 +92,7 @@
 | Is the battery full by then? / Has the harvest limit for the lap been reached? / If the motor stops harvesting, / the system must replace that torque with friction braking — / instantly and accurately. / If the calibration is off, / the balance jumps. / And the rear locks. | Calm, diagnostic. SCREEN: "Check: state of charge · harvest limit reached · blending calibration". |
 | **Key take-out: brake-by-wire turns a variable mix of three rear brakes into one predictable pedal.** | Amplify. |
 
-### Item 3 — THE LEASH (11:15–13:45)
+### Item 3 — THE LEASH (10:45–13:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -107,7 +107,7 @@
 | Now the story from the cold open. / 2014, the first winter test in Jerez. / Sauber's system was mis-calibrated. / Its drivers lost control and spun several times. / The team rebuilt the whole brake-by-wire system. / Many teams and drivers found it hard to adapt in that pre-season. | SCREEN: "Jerez 2014 — Sauber rebuilds BBW after spins (formula1-dictionary.net)". PACE− · ↓ |
 | **Key take-out: the leash is pressure, brain, driver and backup — brake-by-wire may manage the rear brakes, never replace the driver.** | Amplify. |
 
-## Beat 7 — Belief-breaker (13:45–14:45)
+## Beat 7 — Belief-breaker (13:00–14:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -117,21 +117,21 @@
 | Damaging admission: / it does change what the driver FEELS. / The rear part of the pedal feel is simulated. / Drivers took time to get used to it in 2014. / And as Sauber found, / a calibration error can make a car undriveable. / It's invisible only when it's right. | Admit the limits. Calm. |
 | One more detail for the regulation detectives: / an earlier draft of the 2026 rules expressed the limit using "120 percent or 5 bar". / Since Issue 11, it's a clean one-point-two times. / Always read the CURRENT issue. | SCREEN: "C11.6(b) wording changed in Issue 11 (Feb 2025); current Issue 21". |
 
-## Beat 8 — Drill (14:45–15:45)
+## Beat 8 — Drill (14:00–15:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Pen. / Five minutes. / Your worksheet. | SCREEN: "Worksheet — Chapter 7 · 5 minutes". |
 | One: / a blending calculation — how much friction braking must the rear calipers add? / Two: / is a given rear pressure legal under the one-point-two rule? / Three: / order the five steps of brake-by-wire. // Write it down. | PACE− |
 
-## Beat 9 — Amplify and re-hook (15:45–16:15)
+## Beat 9 — Amplify and re-hook (15:00–15:30)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | The line to keep: / **"Brake-by-wire decides who does the rear braking — not how much."** / Once more: / who, / not how much. | Repeat slower. |
 | Now: / in 2026 that motor can harvest up to eight-and-a-half megajoules a lap. / That's about three times the kinetic energy of the whole car at three hundred and ten kilometres an hour. / Where does that energy come from — and what does it mean for the brakes? / Chapter eight. | Re-hook into Chapter 8. ↑ on "where does that energy come from". |
 
-## Beat 10 — Recap and Now (16:15–16:50)
+## Beat 10 — Recap and Now (15:30–16:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -162,7 +162,7 @@
 ## Sources for this chapter
 
 - F1 technical reference, Ch. 6 "Brakes", pp.162–165: three sources of rear braking; battery-full risk; driver can't adjust fast enough; rear MC pressure sensor → ECU → valve; pedal-feel simulator (spring or hydraulic cylinder against spring); bias switch and harvest-level control on the steering wheel; fail-safe to conventional hydraulics on all four wheels.
-- formula1-dictionary.net, "Brake by Wire" and "Brake Balance": 2009 KERS braking-distance problems; 2013 ≈ 80 bhp vs 2014 ≈ 161 bhp harvest; mid-2013 rule update; 2014 Art. 11.7 text; "anything that slows the rear wheels can lock them"; fly-by-wire analogy; fan fears of hidden aids; Sauber Jerez 2014 story; drivers' adaptation.
+- formula1-dictionary.net, "Brake by Wire" and "Brake Balance": 2009 KERS braking-distance problems; 2013 ≈ 80 bhp vs 2014 ≈ 161 bhp harvest; mid-2013 rule update; 2014 Art. 11.7 text; "anything that slows the rear wheels can lock them"; fly-by-wire analogy; fan fears of hidden aids; Sauber Jerez 2014 story; drivers' adaptation; throttle-by-wire / "throttle mapping" precedent (slower response in rain mode); 2014 rear-circuit valve that only bleeds excess pressure back to the tank (hence "partially" by-wire); brake-pedal-feel simulator as on road hybrids.
 - FIA 2026 F1 Regulations, Section C, Issues 11 and 21; 2027 Section C, Issue 04.
 
 **Corrections applied:** brake-by-wire did not replace the hydraulic rear brakes (some page descriptions say it did); Wikipedia material quoted on the web page about road-car by-wire systems (e.g. Mercedes Sensotronic) is outdated and not used; the course does not claim the 2014 harvest figures for 2026 cars.

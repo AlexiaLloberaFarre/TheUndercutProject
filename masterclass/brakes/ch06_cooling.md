@@ -31,7 +31,7 @@
 | Why now? / Because 2026 rewrote the rules around the brake. / The cooling drum's shape is now PRESCRIBED. / The scoop opening is capped. / And any trick that uses brake heat to warm the wheels — / or keeps them warm — / is banned. | SCREEN: "2026 — C3.14.2 prescribed drum · C3.16 scoop apertures · C10.8.3(d) no heating / heat retention of wheels, hubs or brakes". |
 | Why listen to me? / *I work in F1 as a controls engineer.* / [YOUR STORY — 15 s: one true moment where brake temperature drove a decision. No team, no data.] | *Italics* register. ↓ |
 
-## Beat 3 — Promise and count (1:45–2:20)
+## Beat 3 — Promise and count (1:45–2:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -39,7 +39,7 @@
 | **The window**: the temperature range the brake must live in. / **The air path**: how air gets in, through, and out. / **The price**: what cooling costs you — in drag, in aero, and in the rules. | BOARD: write WINDOW (thermometer), AIR PATH (corner), PRICE (a coin) as you say them. |
 | By the end, / you'll look at a brake duct / and see a temperature-control system. / Not a pipe. | ↓ |
 
-## Beat 4 — Define the terms (2:20–3:20)
+## Beat 4 — Define the terms (2:15–3:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -49,7 +49,7 @@
 | **Oxidation.** / Carbon reacting with oxygen in the air. / It's how carbon discs WEAR — / more than by rubbing. | SCREEN: "Carbon wear ≈ oxidation (chemical), not mainly friction". |
 | **Fade.** / Less braking for the same pedal, because something got too hot. | ↓ |
 
-## Beat 5 — Kill the zombie (3:20–4:00)
+## Beat 5 — Kill the zombie (3:15–4:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -76,7 +76,7 @@
 | In reality, drag, the engine and the motor take part of that energy, / and the pads and air take some of the heat. / So it's an upper bound. / But it tells you the scale: / one stop can push a disc across most of its window. / Seven stops a lap. / The cooling has to bring it back down / before the next one. | Damaging admission: name the limits of the estimate. |
 | **Key take-out: cooling isn't about making the brake cold. It's about keeping it inside the window — every stop, every lap.** | Amplify. |
 
-### Item 2 — THE AIR PATH (7:30–10:45)
+### Item 2 — THE AIR PATH (7:30–10:30)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -91,7 +91,7 @@
 | There are two exceptions in the 2026 sporting rules. / If the FIA declares a "change in climatic conditions", / the scoop and the internal cooling ducts may be changed. / And during a race suspension under the red flag, / teams may change the air ducts around the brakes. | SCREEN: "Section B Iss.09 — App. B2 item 3.1; B5.14.4(a)(iv)". |
 | **Key take-out: the air path is scoop, drum, disc, caliper, out — and you choose it before the race, not during it.** | Amplify. |
 
-### Item 3 — THE PRICE (10:45–13:30)
+### Item 3 — THE PRICE (10:30–13:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -105,7 +105,7 @@
 | Let's read that like engineers. / Fifteen thousand to eighteen thousand. / That's twenty per cent more opening at the front. / What does a team gain? / More air to the brakes that do most of the work. / And what does it pay? // Drag — / if it uses all of it. / The rule gives the OPTION. / The engineer still chooses how much to take. | BOARD: "15,000 → 18,000 mm² = +20 % (2027, front)". ↑ on "what does it pay?" ↓ on "chooses". |
 | **Key take-out: cooling costs drag — and in 2026 the rules decide the shape, so the engineering moves inside the drum.** | Amplify. |
 
-## Beat 7 — Belief-breaker (13:30–14:15)
+## Beat 7 — Belief-breaker (13:15–14:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -114,21 +114,21 @@
 | What's true? / **The best brake is the one that stays in its window — at both ends of the car.** / The proof: / teams run different disc specs and ducts at every track. / If colder were always better, / there'd be one spec: the biggest. | BOARD: circle the green band. ↓ |
 | Damaging admission: / the energy coming in is easy to estimate — we just did it. / The heat going OUT is hard. / Air flow, radiation, conduction into the hub and the caliper. / That's why teams lean on simulation and track data, / not a calculation on a whiteboard. | Calm. Admit the limits of the model. |
 
-## Beat 8 — Drill (14:15–15:15)
+## Beat 8 — Drill (14:00–15:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | Pen. / Five minutes. / Your worksheet. | SCREEN: "Worksheet — Chapter 6 · 5 minutes". |
 | One: / repeat my energy estimate for the Montréal hairpin. / Two: / place five symptoms on the thermometer — too cold, or too hot. / Three: / which two 2026 rules changed what a team can do with brake heat? // Write it down. | PACE− · ↓ |
 
-## Beat 9 — Amplify and re-hook (15:15–15:45)
+## Beat 9 — Amplify and re-hook (15:00–15:30)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | The line to keep: / **"Cooling is a window, not a target."** / Once more: / a window, / not a target. | Repeat slower. |
 | Now remember the safety car. / The rear brakes overheated because the motor stopped helping. / Which means the rear braking is shared — / between a motor and a friction brake — / in proportions that change every single corner. / Who manages that, in milliseconds? / Brake-by-wire. / Chapter seven. | Re-hook into Chapter 7. ↑ on "Who manages that". |
 
-## Beat 10 — Recap and Now (15:45–16:20)
+## Beat 10 — Recap and Now (15:30–16:00)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
