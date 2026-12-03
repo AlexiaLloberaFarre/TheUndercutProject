@@ -1,6 +1,6 @@
 # Chapter 14 — Capstone: brake engineer for a weekend
 
-**Part IV · Driving and operating it** · Target length: ≈ 14 min spoken (≈ 1,600 words + presenter stories) · ≈ 20 min with the viewer's worksheet pauses
+**Part IV · Driving and operating it** · Target length: ≈ 14 min spoken (≈ 1,950 words + presenter stories) · ≈ 20 min with the viewer's worksheet pauses
 
 > **Chapter promise:** by the end, the viewer has run a full race weekend as the brake engineer — prepared the car, reacted to three events, and briefed the team in 60 seconds — and leaves with a playbook for their first months in a real team: **PREPARE · REACT · BRIEF.**
 
@@ -71,7 +71,7 @@
 | Then refine it for the corners. / Turn 10 is a slow hairpin. / Turn 13 is a high-speed stop into a chicane. / The balance that's right at the hairpin / may not be right at three hundred and thirty. / That's what the driver's switch is for. | SCREEN: "Milliken §12.2 items 19 & 21: best balance changes with speed". |
 | **Key take-out: prepare from numbers — energy, power, weather — then let the driver fine-tune.** | Amplify. |
 
-### Stage 2 — REACT (8:30–13:30)
+### Stage 2 — REACT (8:30–15:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -90,7 +90,7 @@
 | The ducts stay as they are. / You manage with what the rules still allow. / The driver brings heat in by using the brakes on the way to the grid — / driving is the only heater the rules permit. / And if one axle is colder than the other, / the balance can send more of the work to it — / Event B in reverse. / Then you watch the temperature trend over the first laps, / and you tell the driver what you see. | SCREEN: "C10.8.3(d) — heating only by driving the car". |
 | **Key take-out: every reaction has three parts — what you do now, what you watch, and what the rules let you do next.** | Amplify. |
 
-### Stage 3 — BRIEF (13:30–17:00)
+### Stage 3 — BRIEF (15:15–19:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -107,7 +107,7 @@
 | ⏸ PAUSE. / Now write YOUR brief / for Event C. / Sixty seconds. / Then read it out loud, / and time it. | SCREEN: "Brief · 5 minutes · read aloud · time it". |
 | **Key take-out: if they can't decide after your brief, you didn't brief — you reported.** | Amplify. |
 
-## Beat 7 — Belief-breaker (17:00–17:45)
+## Beat 7 — Belief-breaker (19:15–20:15)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -117,7 +117,7 @@
 | Proof? / Event C. / The right duct option, ready on Saturday night, / is worth nothing / if nobody says yes before the race starts. | ↓ |
 | Damaging admission: / sixty seconds simplifies. / It hides uncertainty. / So keep the detail in writing — / the data, the assumptions, the options — / and let the brief point to it. | Admit the limit. ↓ |
 
-## Beat 8 — Your next team: my playbook (17:45–20:15)
+## Beat 8 — Your next team: my playbook (20:15–22:45)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
@@ -131,13 +131,13 @@
 | **Seven.** Keep your own checklists. / Write them, / use them, / improve them after every event. | |
 | [YOUR STORY — optional, 20 s: one of these seven that saved you, told generally.] | *Italics*. |
 
-## Beat 9 — Amplify (20:15–20:40)
+## Beat 9 — Amplify (22:45–23:10)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
 | If you keep one line from this whole course: / **"An F1 brake is a different answer to a different question."** / Your job, from today, / is to keep asking the right questions. | Callback to Chapter 1. Repeat slower. |
 
-## Beat 10 — Course recap and Now (20:40–21:40)
+## Beat 10 — Course recap and Now (23:10–24:10)
 
 | SAY | DELIVERY · ON SCREEN |
 |---|---|
