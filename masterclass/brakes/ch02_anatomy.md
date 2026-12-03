@@ -1,6 +1,6 @@
 # Chapter 2 — Anatomy: from the foot to the tyre
 
-**Part I · What a braking system is** · Target length: 14–16 min (≈1,800 spoken words + demos and board work)
+**Part I · What a braking system is** · Target length: 14–16 min (≈1,900 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can draw the complete F1 brake system from memory, name every major part, put it in one of three zones — **ASK · CARRY · CONVERT** — and use that map to diagnose a problem.
 

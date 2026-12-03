@@ -1,6 +1,6 @@
 # Chapter 1 — Road car vs F1 car: same principle, different world
 
-**Part I · What a braking system is** · Target length: 14–16 min (≈1,800 spoken words + demos and board work)
+**Part I · What a braking system is** · Target length: 14–16 min (≈1,950 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can look at any brake — road car, GT car, F1 car — and explain *why* it is built the way it is, using three ideas: **Force, Heat, Control.**
 

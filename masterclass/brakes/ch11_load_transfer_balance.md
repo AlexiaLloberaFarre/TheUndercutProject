@@ -1,6 +1,6 @@
 # Chapter 11 — Load transfer and brake balance
 
-**Part III · Analysing performance** · Target length: 14–16 min (≈1,800 spoken words + demos and board work)
+**Part III · Analysing performance** · Target length: 13–15 min (≈1,500 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can calculate how much load moves to the front under braking, work out the ideal front brake share at low and high speed, and explain why the right brake balance changes with speed, deceleration and corner — and how a driver and engineer find it. Three ideas: **TRANSFER · TARGET · MOVING TARGET.**
 

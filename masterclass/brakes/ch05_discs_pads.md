@@ -1,6 +1,6 @@
 # Chapter 5 — Discs & pads: carbon-carbon (and what 2026 adds)
 
-**Part II · The components** · Target length: 13–15 min (≈1,500 spoken words + demos and board work)
+**Part II · The components** · Target length: 13–15 min (≈1,450 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can explain what carbon-carbon is and how it's made, why an F1 disc floats on a bell and is drilled with over a thousand holes, how its size rules have changed from 1998 to 2026, and why carbon brakes wear by **oxidation**, not friction.
 

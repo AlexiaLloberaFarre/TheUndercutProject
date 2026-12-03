@@ -1,6 +1,6 @@
 # Chapter 8 — 2026: the rear axle becomes a power plant
 
-**Part II · The components** · Target length: 14–16 min (≈1,800 spoken words + demos and board work)
+**Part II · The components** · Target length: 13–15 min (≈1,600 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can state the 2026 energy-recovery limits that touch the brakes, estimate how much of a real braking zone the motor can actually capture, and explain why a stronger motor makes the friction brakes' job **more variable, not smaller** — using three ideas: **THE LIMITS · THE ENERGY · THE CONSEQUENCES.**
 

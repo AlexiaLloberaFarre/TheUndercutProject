@@ -4,22 +4,26 @@ A 14-chapter video masterclass for future Formula 1 engineers. Each chapter is a
 
 ## Structure
 
-| Part | Ch | Title | Status |
-|---|---|---|---|
-| **I — What a braking system is** | 1 | [Road car vs F1 car: same principle, different world](ch01_road_vs_f1.md) · [worksheet](ch01_worksheet.md) | Draft |
-| | 2 | [Anatomy: from the foot to the tyre](ch02_anatomy.md) · [worksheet](ch02_worksheet.md) | Draft |
-| **II — The components** | 3 | Pedal box & hydraulics | — |
-| | 4 | Calipers | — |
-| | 5 | Discs & pads (carbon-carbon, CMC) | — |
-| | 6 | Cooling | — |
-| | 7 | Brake-by-wire | — |
-| | 8 | 2026: the rear axle becomes a power plant | — |
-| **III — Analysing performance** | 9 | Physics of stopping: energy, power, g-g | — |
-| | 10 | The tyre is the real brake | — |
-| | 11 | Load transfer & brake balance | — |
-| **IV — Driving and operating it** | 12 | Driving the brakes | — |
-| | 13 | Trackside brake engineering | — |
-| | 14 | Capstone: brake engineer for a weekend | — |
+| Part | Ch | Script | Worksheet | Image brief | Length |
+|---|---|---|---|---|---|
+| **I — What a braking system is** | 1 | [Road car vs F1 car: same principle, different world](ch01_road_vs_f1.md) | [ws](ch01_worksheet.md) | [img](ch01_images.md) | 14–16 min |
+| | 2 | [Anatomy: from the foot to the tyre](ch02_anatomy.md) | [ws](ch02_worksheet.md) | [img](ch02_images.md) | 14–16 min |
+| **II — The components** | 3 | [Pedal box & hydraulics](ch03_pedal_box_hydraulics.md) | [ws](ch03_worksheet.md) | [img](ch03_images.md) | 14–16 min |
+| | 4 | [Calipers](ch04_calipers.md) | [ws](ch04_worksheet.md) | [img](ch04_images.md) | 13–15 min |
+| | 5 | [Discs & pads: carbon-carbon (and what 2026 adds)](ch05_discs_pads.md) | [ws](ch05_worksheet.md) | [img](ch05_images.md) | 13–15 min |
+| | 6 | [Cooling](ch06_cooling.md) | [ws](ch06_worksheet.md) | [img](ch06_images.md) | 14–16 min |
+| | 7 | [Brake-by-wire](ch07_brake_by_wire.md) | [ws](ch07_worksheet.md) | [img](ch07_images.md) | 13–15 min |
+| | 8 | [2026: the rear axle becomes a power plant](ch08_2026_power_plant.md) | [ws](ch08_worksheet.md) | [img](ch08_images.md) | 13–15 min |
+| **III — Analysing performance** | 9 | [The physics of stopping: energy, power, g-g](ch09_physics_of_stopping.md) | [ws](ch09_worksheet.md) | [img](ch09_images.md) | 13–15 min |
+| | 10 | [The tyre is the real brake: slip, lock-up, friction circle](ch10_tyre.md) | [ws](ch10_worksheet.md) | [img](ch10_images.md) | 13–15 min |
+| | 11 | [Load transfer and brake balance](ch11_load_transfer_balance.md) | [ws](ch11_worksheet.md) | [img](ch11_images.md) | 13–15 min |
+| **IV — Driving and operating it** | 12 | [Driving the brakes](ch12_driving.md) | [ws](ch12_worksheet.md) | [img](ch12_images.md) | 13–15 min |
+| | 13 | [Trackside brake engineering](ch13_trackside.md) | [ws](ch13_worksheet.md) | [img](ch13_images.md) | 13–15 min |
+| | 14 | [Capstone: brake engineer for a weekend](ch14_capstone.md) | [ws](ch14_worksheet.md) | [img](ch14_images.md) | ≈20 min with pauses |
+
+All chapters are **drafts for the presenter's review**. `[YOUR STORY — …]` slots must be filled or cut before filming.
+
+**Finding images:** paste [IMAGE_AGENT_GUIDELINES.md](IMAGE_AGENT_GUIDELINES.md) into your image-research agent as its instructions, then give it one chapter's script and image brief at a time.
 
 Order of learning: **what it is → how each part works → why it is designed that way → how it is designed and made → how it performs → how it is driven and operated.**
 
@@ -88,7 +92,7 @@ Regulations change several times a year. **Check fia.com for a newer issue befor
 
 ## Other sources
 
-- F1 technical reference book, Chapter 6 "Brakes", pp. 153–169 (photographed pages; pp. 159 and 161 not available).
+- F1 technical reference book, Chapter 6 "Brakes", pp. 153–169 (photographed pages; p. 161 not available).
 - W. F. Milliken & D. L. Milliken, *Race Car Vehicle Dynamics*, SAE, 1995 — Ch. 1, §2.3, §2.4, §2.7, §12.2, §17.3, §18.5, §18.8, §20.3.
 - formula1-dictionary.net — brake pages (braking systems, brake balance, brake-by-wire, carbon-carbon, braking technique, advanced braking technique, left-foot braking). Many figures there are from the 2010s and some are wrong; the course labels the year of every figure and corrects errors.
 - Brembo braking data for Montréal (2019, 2022) and the Hungaroring (2021 vs 2022), as reproduced in the reference book.

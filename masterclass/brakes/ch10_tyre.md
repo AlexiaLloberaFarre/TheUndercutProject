@@ -1,6 +1,6 @@
 # Chapter 10 — The tyre is the real brake: slip, lock-up, friction circle
 
-**Part III · Analysing performance** · Target length: 14–16 min (≈1,800 spoken words + demos and board work)
+**Part III · Analysing performance** · Target length: 13–15 min (≈1,600 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can explain why maximum braking happens with the wheel still turning, what a lock-up does to the tyre and the car, and how braking and cornering share one budget of grip — the friction circle. Three ideas: **SLIP · LOCK · CIRCLE.**
 

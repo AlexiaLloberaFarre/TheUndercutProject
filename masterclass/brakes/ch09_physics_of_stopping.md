@@ -1,6 +1,6 @@
 # Chapter 9 — The physics of stopping: energy, power, g-g
 
-**Part III · Analysing performance** · Target length: 14–16 min (≈1,800 spoken words + demos and board work)
+**Part III · Analysing performance** · Target length: 13–15 min (≈1,500 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can take any braking zone — entry speed, exit speed, time — and calculate the energy, the average power and the deceleration, check whether the data is even possible, and place the stop on a g-g diagram. Three ideas: **ENERGY · POWER · ENVELOPE.**
 

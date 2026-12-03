@@ -1,6 +1,6 @@
 # Chapter 3 — Pedal box & hydraulics
 
-**Part II · The components** · Target length: 14–16 min (≈1,800 spoken words + demos and board work)
+**Part II · The components** · Target length: 14–16 min (≈1,750 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can follow the driver's foot force through the pedal, the balance bar, the master cylinders and the fluid — and calculate, with Milliken's two equations, how one human leg makes F1 braking pressure with **no servo at all**.
 

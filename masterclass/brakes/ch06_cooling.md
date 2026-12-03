@@ -1,6 +1,6 @@
 # Chapter 6 — Cooling
 
-**Part II · The components** · Target length: 14–16 min (≈1,800 spoken words + demos and board work)
+**Part II · The components** · Target length: 14–16 min (≈1,750 spoken words + demos and board work)
 
 > **Chapter promise:** by the end, the viewer can explain why an F1 brake is not cooled "as much as possible" but held inside a **temperature window**, trace the air from scoop to wheel, and say what the 2026 rules allow a team to change — using three ideas: **THE WINDOW · THE AIR PATH · THE PRICE.**
 
