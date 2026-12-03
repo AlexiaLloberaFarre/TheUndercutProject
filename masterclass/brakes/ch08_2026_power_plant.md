@@ -143,6 +143,7 @@
 | Battery window | C5.2.9 | Max − min state of charge ≤ 4 MJ on track. | **2027: 4.5 MJ** |
 | Recharge | C5.2.10 | ≤ 8.5 MJ per lap; may be 7 MJ where braking + partial-load energy ≤ 7 MJ; quali/sprint-quali may be reduced to no less than 4 MJ; +0.5 MJ under B7.2 (Overtake); no limit behind the SC in Low Grip; fundamentals in FIA-F1-DOC-034. | **Changed in later 2026 issues** (reduced limit was 8 MJ; quali floor was 5 MJ) · **2027: adds 10 MJ limit on recon/formation/SC laps, quali out-laps and slow laps** |
 | MGU-K torque | C5.2.11 | Mechanical torque ≤ 500 Nm, referenced to crankshaft speed. | Unchanged |
+| Standing start | C5.2.12 | MGU-K may only be used once the car reaches 50 km/h (FIA-mandated exceptions). | Current |
 | Exhaust energy | C5.3.1(2) | The turbocharger turbine is the sole permitted means of extracting energy from the exhaust (no MGU-H). | Current |
 | Engine-braking map | C5.12.3 | Minimum torque in the driver torque-demand map must be a negative value greater than −0.0027 × rpm − 30 Nm. | Unchanged |
 | Power reduction | C5.12.6 | Total reduction of driver maximum power demand ≤ 700 kW. | **Changed** (was 450 kW) · **2027: 725 kW** |
