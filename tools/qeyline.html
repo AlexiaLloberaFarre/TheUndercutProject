@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qeyline</title>
+<meta name="description" content="Check whether your Bitcoin or Ethereum keys are already exposed to a future quantum computer. Single addresses or a whole wallet from its xpub.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work tool: a calm, exact risk check for crypto holders
+   IDEA a station departure board: each address is a line with a hard status
+   PICTURE the live result: big value-at-risk figure + one stacked bar of addresses by status
+   COLOUR white, black, signal red for exposed; orange, green, grey for other states; night #0e0e0e
+   TYPE Archivo wide 800 for titles and numerals + Archivo text
+   LAYOUT laptop: input panel left, result board right; phone: title, result, input */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#0b0b0b,#f2f2f2);--mute:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#d9d9d9,#2c2c2c);--panel:light-dark(#f4f4f4,#171717);--red:light-dark(#e4002b,#ff3b5c);--org:light-dark(#d96b00,#ff9d3a);--grn:light-dark(#0a8a4a,#35c97f);--gry:light-dark(#9a9a9a,#6b6b6b);--blu:light-dark(#1d4ed8,#6b93ff)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{border-top:10px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-stretch:112%;font-size:24px;letter-spacing:-.01em}
+.brand svg{flex:none}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;letter-spacing:-.02em;font-weight:800;font-stretch:112%;margin:22px 0 10px;text-wrap:balance}
+.lede{max-width:66ch;color:var(--mute);margin:0}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,40px);align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);padding:20px}
+.tabs{display:flex;flex-wrap:wrap;border-bottom:2px solid var(--ink);margin:-4px 0 18px}
+.tabs button{background:transparent;color:var(--ink);border:0;border-bottom:5px solid transparent;margin-bottom:-2px;padding:0 14px 0 0}
+.tabs button[aria-selected=true]{border-bottom-color:var(--red)}
+label{font-weight:700;display:block;margin-bottom:8px}
+textarea,select{width:100%;font:16px/1.5 ui-monospace,Menlo,Consolas,monospace;padding:12px;border:1px solid var(--mute);background:var(--bg);color:var(--ink);overflow-wrap:anywhere}
+textarea{min-height:150px;resize:vertical}
+#xpub{min-height:96px}
+select{font-family:Archivo,sans-serif;min-height:44px;padding:8px 10px;margin-top:4px}
+textarea:focus,select:focus,button:focus-visible,summary:focus-visible{outline:3px solid var(--blu);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:center}
+button{font:700 16px Archivo,sans-serif;min-height:44px;padding:0 18px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}
+button:hover{opacity:.85}
+button:disabled{opacity:.5;cursor:wait}
+.hint{font-size:14px;color:var(--mute);margin:12px 0 0}
+.warn{font-size:14px;color:var(--red);font-weight:700;margin:10px 0 0;min-height:1.4em}
+.sum{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px 24px;border-top:4px solid var(--ink);padding-top:14px}
+.big{font-size:clamp(30px,4.2vw,52px);font-weight:800;font-stretch:112%;line-height:1.05;overflow-wrap:anywhere}
+.eth{font-size:clamp(20px,2.4vw,28px);font-weight:800;font-stretch:112%;margin-top:4px}
+.cap{font-size:14px;color:var(--mute)}
+.prog{font-size:14px;margin-top:10px;min-height:1.5em;font-variant-numeric:tabular-nums}
+.bar{display:flex;height:30px;margin:14px 0 6px;background:var(--line)}
+.bar span{display:block;height:100%;transition:width .5s}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px}
+.dot{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.board{margin-top:22px;border-top:1px solid var(--ink)}
+.item{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tag{font-weight:800;font-stretch:112%;font-size:15px;color:#fff;padding:6px 10px;align-self:start;text-align:center}
+.addr{font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.meta{font-size:14px;color:var(--mute)}
+.why{margin:6px 0 0}
+.todo{margin:6px 0 0;font-weight:600}
+details{margin-top:8px;font-size:15px}
+summary{cursor:pointer;font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:28px}
+details p{margin:6px 0 0;color:var(--mute)}
+.risk{background:var(--red)}.rev{background:var(--org)}.hid{background:var(--grn)}.unu{background:var(--gry)}.con{background:var(--blu)}.err{background:#555}
+.sample{font-size:13px;color:var(--mute);margin:10px 0 0}
+.empty{padding:18px 0;color:var(--mute)}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;font-weight:800;font-stretch:112%;margin:0 0 14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{border-bottom:2px solid var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.toast{font-size:14px;color:var(--grn);min-height:1.5em}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer p{margin:0 0 6px;max-width:90ch}
+@media(max-width:820px){.grid,.two{grid-template-columns:minmax(0,1fr)}.res{order:-1}}
+@media(max-width:600px){.item{grid-template-columns:minmax(0,1fr)}.tag{justify-self:start}.sum{grid-template-columns:minmax(0,1fr)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:700;flex:none;width:7.5em}}
+@media(prefers-reduced-motion:reduce){.bar span{transition:none}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<div class="brand"><svg width="44" height="30" viewBox="0 0 66 44" aria-hidden="true"><circle cx="20" cy="20" r="14" fill="none" stroke="currentColor" stroke-width="7"/><path d="M28 28 L38 37 H66" fill="none" stroke="var(--red)" stroke-width="7"/></svg><span>Qeyline</span></div>
+<h1>Is your crypto exposed to a quantum computer?</h1>
+<p class="lede">Check single Bitcoin or Ethereum addresses, or a whole Bitcoin wallet from its extended public key (xpub). Qeyline tells you which keys are already visible on the blockchain, how much money sits behind them and what to do. No wallet connection, no private keys, nothing stored.</p>
+</div></header>
+
+<main class="band" style="padding-top:0"><div class="wrap grid">
+<section class="panel">
+<div class="tabs" role="tablist">
+<button type="button" role="tab" id="tA" aria-selected="true" aria-controls="pA">Addresses</button>
+<button type="button" role="tab" id="tW" aria-selected="false" aria-controls="pW">Whole wallet (xpub)</button>
+</div>
+<div id="pA" role="tabpanel" aria-labelledby="tA">
+<label for="addrs">Addresses, one per line (up to 20)</label>
+<textarea id="addrs" spellcheck="false" autocomplete="off" placeholder="bc1q…&#10;1A1z…&#10;0x…"></textarea>
+<div class="row">
+<button id="go" type="button">Check exposure</button>
+<button id="ex" class="ghost" type="button">Try famous addresses</button>
+<button id="clr" class="ghost" type="button">Clear</button>
+</div>
+<p class="hint">Only public addresses. Never paste a seed phrase or private key here or anywhere.</p>
+</div>
+<div id="pW" role="tabpanel" aria-labelledby="tW" hidden>
+<label for="xpub">Extended public key (xpub, ypub or zpub)</label>
+<textarea id="xpub" spellcheck="false" autocomplete="off" placeholder="zpub6r…"></textarea>
+<label for="xtype" style="margin-top:12px">Address type</label>
+<select id="xtype">
+<option value="auto">Detect automatically</option>
+<option value="p2wpkh">Native SegWit (bc1q…), BIP84</option>
+<option value="p2pkh">Legacy (1…), BIP44</option>
+<option value="p2sh">Nested SegWit (3…), BIP49</option>
+<option value="p2tr">Taproot (bc1p…), BIP86</option>
+</select>
+<div class="row"><button id="scan" type="button">Scan wallet</button><button id="stop" class="ghost" type="button" hidden>Stop</button></div>
+<p class="warn" id="xwarn" role="alert"></p>
+<p class="hint">Your wallet app shows it under account settings, often as "Export xpub" or "Show extended public key". It can't move funds, but it shows your whole balance and history, so share it only with tools you trust.</p>
+<p class="hint">Qeyline works out the addresses inside your browser; the xpub itself is never sent anywhere. Each address is then looked up on mempool.space, which can see that they belong together.</p>
+</div>
+<p class="hint">Lookups go from your browser to mempool.space (Bitcoin) and a public Ethereum node.</p>
+</section>
+
+<section class="res" aria-live="polite">
+<div class="sum">
+<div><div class="big" id="vRisk">0.91 BTC</div><div class="eth" id="vEth" hidden></div><div class="cap">sitting behind a visible key</div></div>
+<div><div class="big" id="vCnt">2 of 4</div><div class="cap" id="cCnt">addresses with funds at risk</div></div>
+</div>
+<div class="prog" id="prog"></div>
+<div class="bar" id="bar" role="img" aria-label="Addresses by status"></div>
+<div class="legend" id="leg"></div>
+<div class="board" id="board"></div>
+<p class="sample" id="sampleNote">Example result with made-up balances. Paste your own addresses or xpub to run a real check.</p>
+<div class="row"><button id="share" class="ghost" type="button">Copy summary to share</button><span class="toast" id="toast"></span></div>
+</section>
+</div></main>
+
+<section class="band" style="background:var(--panel);border-top:1px solid var(--line)"><div class="wrap two">
+<div>
+<h2>When is a key visible?</h2>
+<p>Most Bitcoin addresses are a <strong>hash</strong> of the public key, so the key stays hidden until you spend from the address. Spending puts the key on the blockchain for ever. Anything still at that address afterwards, or sent to it later, is protected only by elliptic-curve cryptography, which Shor's algorithm on a large quantum computer would break.</p>
+<p>Taproot addresses (bc1p) are different: the key is inside the address itself, so it is visible from the first deposit. On Ethereum, the key becomes visible with the first transaction you send.</p>
+<p class="cap">No computer can do this today. Bitcoin's own fix (BIP-360/361) is still a draft, so moving to a fresh, never-spent address is the best protection available now.</p>
+</div>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Address type</th><th>Starts with</th><th>Key visible</th></tr></thead>
+<tbody>
+<tr><td data-l="Type">Legacy (P2PKH)</td><td data-l="Starts">1…</td><td data-l="Visible">After first spend</td></tr>
+<tr><td data-l="Type">Script / nested SegWit (P2SH)</td><td data-l="Starts">3…</td><td data-l="Visible">After first spend</td></tr>
+<tr><td data-l="Type">Native SegWit (P2WPKH, P2WSH)</td><td data-l="Starts">bc1q…</td><td data-l="Visible">After first spend</td></tr>
+<tr><td data-l="Type">Taproot (P2TR)</td><td data-l="Starts">bc1p…</td><td data-l="Visible">Always</td></tr>
+<tr><td data-l="Type">Early pay-to-public-key (P2PK)</td><td data-l="Starts">no address</td><td data-l="Visible">Always (about 1.7M BTC, many from 2009–10)</td></tr>
+<tr><td data-l="Type">Ethereum account</td><td data-l="Starts">0x…</td><td data-l="Visible">After first sent transaction</td></tr>
+</tbody></table>
+</div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<p>Qeyline is a free information tool, not financial advice. It never asks for private keys or seed phrases; anyone who does is trying to steal from you.</p>
+<p>Results depend on public blockchain data at the moment of the check.</p>
+</div></footer>
+
+<script>
+{
+const ST={
+  risk:{c:'risk',t:'Exposed',col:'var(--red)',todo:'Move these funds to a brand-new address that has never sent a transaction. For long-term storage prefer bc1q over bc1p. Do not reuse addresses.',qd:'This is the first target on Q-Day. The key is already public, so an attacker can work out the private key at leisure and move the funds without waiting for you to do anything.'},
+  rev:{c:'rev',t:'Key revealed',col:'var(--org)',todo:'The address is empty, so nothing is at risk now. Never send funds to it again.',qd:'Nothing to steal. The danger is new money arriving: anything sent here later is exposed at once. In a normal wallet this key does not reveal your other addresses.'},
+  hid:{c:'hid',t:'Hidden',col:'var(--grn)',todo:'Safe for now. Your key appears the moment you spend: send all funds, change included, to a fresh address when you do.',qd:'Protected while you hold. The weak moment is spending: your key is broadcast and waits about 10 minutes for a block, a window only a very fast quantum computer could use. Any change left here afterwards is exposed.'},
+  unu:{c:'unu',t:'Unused',col:'var(--gry)',todo:'Nothing here yet. Fine to receive; once you spend from it, stop using it.',qd:'Nothing at risk. Funds sent here will be hidden, unless this is a bc1p Taproot address, where they are exposed at once.'},
+  con:{c:'con',t:'Contract',col:'var(--blu)',todo:'Smart-contract wallet: its safety depends on the keys of the accounts that control it. Check those addresses too.',qd:'The contract has no key of its own, but whoever controls its signer accounts controls it. Unlike plain accounts, contract wallets can be upgraded to quantum-resistant signatures.'},
+  err:{c:'err',t:'Check failed',col:'#555',todo:'',qd:''}
+};
+const ETH_TODO='Move these funds to a brand-new account that has never sent a transaction, and use it only to hold. Every outgoing transaction reveals the key again.';
+const P2PK_KEYS={'1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa':'This is the genesis-block address. Its public key is published in the 2009 genesis block as a pay-to-public-key output, so it is visible regardless of spending.'};
+const SAMPLE=[
+  {addr:'bc1p… (example Taproot address)',type:'Taproot (P2TR)',st:'risk',bal:'0.40 BTC',why:'Taproot puts the public key inside the address, so it is visible from the first deposit.',risk:0.4,unit:'BTC'},
+  {addr:'1… (example legacy address, reused)',type:'Legacy (P2PKH)',st:'risk',bal:'0.51 BTC',why:'This address has spent before (3 times), which published its key, and it still holds funds.',risk:0.51,unit:'BTC'},
+  {addr:'bc1q… (example never-spent address)',type:'Native SegWit (P2WPKH)',st:'hid',bal:'1.20 BTC',why:'Received funds but has never spent, so only a hash of the key is public.',risk:0,unit:'BTC'},
+  {addr:'0x… (example Ethereum account)',type:'Ethereum account',st:'rev',bal:'0 ETH',why:'This account has sent 14 transactions, so its key is public, but it is empty.',risk:0,unit:'ETH'}
+];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cat=(...a)=>{const o=new Uint8Array(a.reduce((s,x)=>s+x.length,0));let p=0;for(const x of a){o.set(x,p);p+=x.length}return o};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+
+/* ---- hashes ---- */
+const te=new TextEncoder();
+async function sha(b){return new Uint8Array(await crypto.subtle.digest('SHA-256',b))}
+async function hmac512(key,data){const k=await crypto.subtle.importKey('raw',key,{name:'HMAC',hash:'SHA-512'},false,['sign']);return new Uint8Array(await crypto.subtle.sign('HMAC',k,data))}
+const RZL=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,7,4,13,1,10,6,15,3,12,0,9,5,2,14,11,8,3,10,14,4,9,15,8,1,2,7,0,6,13,11,5,12,1,9,11,10,0,8,12,4,13,3,7,15,14,5,6,2,4,0,5,9,7,12,2,10,14,1,3,8,11,6,15,13];
+const RZR=[5,14,7,0,9,2,11,4,13,6,15,8,1,10,3,12,6,11,3,7,0,13,5,10,14,15,8,12,4,9,1,2,15,5,1,3,7,14,6,9,11,8,12,2,10,0,4,13,8,6,4,1,3,11,15,0,5,12,2,13,9,7,10,14,12,15,10,4,1,5,8,7,6,2,13,14,0,3,9,11];
+const RSL=[11,14,15,12,5,8,7,9,11,13,14,15,6,7,9,8,7,6,8,13,11,9,7,15,7,12,15,9,11,7,13,12,11,13,6,7,14,9,13,15,14,8,13,6,5,12,7,5,11,12,14,15,14,15,9,8,9,14,5,6,8,6,5,12,9,15,5,11,6,8,13,12,5,12,13,14,11,8,5,6];
+const RSR=[8,9,9,11,13,15,15,5,7,7,8,11,14,14,12,6,9,13,15,7,12,8,9,11,7,7,12,7,6,15,13,11,9,7,15,11,8,6,6,14,12,13,5,14,13,13,7,5,15,5,8,11,14,14,6,14,6,9,12,9,12,5,15,8,8,5,12,9,12,5,14,6,8,13,6,5,15,13,11,11];
+const RKL=[0,0x5a827999,0x6ed9eba1,0x8f1bbcdc,0xa953fd4e],RKR=[0x50a28be6,0x5c4dd124,0x6d703ef3,0x7a6d76e9,0];
+const rf=(j,x,y,z)=>j<16?x^y^z:j<32?(x&y)|(~x&z):j<48?(x|~y)^z:j<64?(x&z)|(y&~z):x^(y|~z);
+const rl=(x,n)=>(x<<n)|(x>>>(32-n));
+function rmd160(m){
+  const l=m.length,pl=Math.ceil((l+9)/64)*64,b=new Uint8Array(pl);b.set(m);b[l]=0x80;
+  const dv=new DataView(b.buffer);dv.setUint32(pl-8,(l*8)>>>0,true);dv.setUint32(pl-4,Math.floor(l*8/2**32),true);
+  let h0=0x67452301,h1=0xefcdab89|0,h2=0x98badcfe|0,h3=0x10325476,h4=0xc3d2e1f0|0;const X=new Array(16);
+  for(let o=0;o<pl;o+=64){
+    for(let i=0;i<16;i++)X[i]=dv.getUint32(o+i*4,true)|0;
+    let al=h0,bl=h1,cl=h2,dl=h3,el=h4,ar=h0,br=h1,cr=h2,dr=h3,er=h4;
+    for(let j=0;j<80;j++){
+      let t=(rl((al+rf(j,bl,cl,dl)+X[RZL[j]]+RKL[j>>4])|0,RSL[j])+el)|0;al=el;el=dl;dl=rl(cl,10);cl=bl;bl=t;
+      t=(rl((ar+rf(79-j,br,cr,dr)+X[RZR[j]]+RKR[j>>4])|0,RSR[j])+er)|0;ar=er;er=dr;dr=rl(cr,10);cr=br;br=t;
+    }
+    const t=(h1+cl+dr)|0;h1=(h2+dl+er)|0;h2=(h3+el+ar)|0;h3=(h4+al+br)|0;h4=(h0+bl+cr)|0;h0=t;
+  }
+  const out=new Uint8Array(20),ov=new DataView(out.buffer);[h0,h1,h2,h3,h4].forEach((h,i)=>ov.setUint32(i*4,h>>>0,true));return out;
+}
+const h160=async b=>rmd160(await sha(b));
+
+/* ---- encodings ---- */
+const CH='qpzry9x8gf2tvdw0s3jn54khce6mua7l';
+function polymod(v){const G=[0x3b6a57b2,0x26508e6d,0x1ea119fa,0x3d4233dd,0x2a1462b3];let c=1;for(const x of v){const b=c>>>25;c=((c&0x1ffffff)<<5)^x;for(let i=0;i<5;i++)if((b>>>i)&1)c^=G[i];}return c>>>0}
+function hrpx(h){const r=[];for(const ch of h)r.push(ch.charCodeAt(0)>>5);r.push(0);for(const ch of h)r.push(ch.charCodeAt(0)&31);return r}
+function bech(s){
+  if(s!==s.toLowerCase()&&s!==s.toUpperCase())return null;
+  s=s.toLowerCase();const p=s.lastIndexOf('1');if(p<1||p+7>s.length||s.length>90)return null;
+  const h=s.slice(0,p),d=[];for(const ch of s.slice(p+1)){const i=CH.indexOf(ch);if(i<0)return null;d.push(i)}
+  const pm=polymod(hrpx(h).concat(d));const enc=pm===1?'bech32':pm===0x2bc830a3?'bech32m':null;if(!enc)return null;
+  return{h,d:d.slice(0,-6),enc}
+}
+function conv(d){let a=0,b=0;const r=[];for(const v of d){a=((a<<5)|v)&0xffff;b+=5;while(b>=8){b-=8;r.push((a>>b)&255)}}if(b>=5||((a<<(8-b))&255))return null;return r}
+function to5(bytes){let a=0,n=0;const r=[];for(const v of bytes){a=((a<<8)|v)&0xffff;n+=8;while(n>=5){n-=5;r.push((a>>n)&31)}}if(n>0)r.push((a<<(5-n))&31);return r}
+function bechEnc(ver,prog){const d=[ver].concat(to5(prog));const pm=polymod(hrpx('bc').concat(d,[0,0,0,0,0,0]))^(ver===0?1:0x2bc830a3);for(let i=0;i<6;i++)d.push((pm>>>(5*(5-i)))&31);return 'bc1'+d.map(x=>CH[x]).join('')}
+const B58='123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz';
+function b58(s){let n=0n;for(const ch of s){const i=B58.indexOf(ch);if(i<0)return null;n=n*58n+BigInt(i)}const out=[];while(n>0n){out.unshift(Number(n%256n));n/=256n}for(const ch of s){if(ch==='1')out.unshift(0);else break}return Uint8Array.from(out)}
+function b58e(b){let n=0n;for(const x of b)n=n*256n+BigInt(x);let s='';while(n>0n){s=B58[Number(n%58n)]+s;n/=58n}for(const x of b){if(x===0)s='1'+s;else break}return s}
+async function b58ck(p){const h=await sha(await sha(p));return b58e(cat(p,h.slice(0,4)))}
+
+/* ---- secp256k1 (public-key maths only; no private keys are ever handled) ---- */
+const Pp=2n**256n-2n**32n-977n,Nn=0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364141n;
+const GP=[0x79BE667EF9DCBBAC55A06295CE870B07029BFCDB2DCE28D959F2815B16F81798n,0x483ADA7726A3C4655DA4FBFC0E1108A8FD17B448A68554199C47D08FFB10D4B8n,1n];
+const md=a=>{a%=Pp;return a<0n?a+Pp:a};
+function inv(a){let r0=md(a),r1=Pp,s0=1n,s1=0n;while(r1){const q=r0/r1;[r0,r1]=[r1,r0-q*r1];[s0,s1]=[s1,s0-q*s1]}return md(s0)}
+function pw(b,e){let r=1n;b=md(b);while(e>0n){if(e&1n)r=r*b%Pp;b=b*b%Pp;e>>=1n}return r}
+function jdbl(p){const[X,Y,Z]=p;if(!Z||!Y)return[0n,1n,0n];const YY=Y*Y%Pp,S=4n*X*YY%Pp,M=3n*X*X%Pp,X3=md(M*M-2n*S);return[X3,md(M*(S-X3)-8n*YY*YY),2n*Y*Z%Pp]}
+function jadd(p,q){
+  if(!p[2])return q;if(!q[2])return p;
+  const[X1,Y1,Z1]=p,[X2,Y2,Z2]=q,Z11=Z1*Z1%Pp,Z22=Z2*Z2%Pp,U1=X1*Z22%Pp,U2=X2*Z11%Pp,S1=Y1*Z2%Pp*Z22%Pp,S2=Y2*Z1%Pp*Z11%Pp;
+  if(U1===U2)return S1===S2?jdbl(p):[0n,1n,0n];
+  const H=md(U2-U1),R=md(S2-S1),HH=H*H%Pp,HHH=H*HH%Pp,X3=md(R*R-HHH-2n*U1*HH);
+  return[X3,md(R*(U1*HH-X3)-S1*HHH),H*Z1%Pp*Z2%Pp];
+}
+function mulG(k){let R=[0n,1n,0n],Q=GP;while(k>0n){if(k&1n)R=jadd(R,Q);Q=jdbl(Q);k>>=1n}return R}
+function aff(p){const zi=inv(p[2]),z2=zi*zi%Pp;return[p[0]*z2%Pp,p[1]*z2%Pp*zi%Pp,1n]}
+function lift(x,odd){const y2=md(x*x%Pp*x+7n);let y=pw(y2,(Pp+1n)/4n);if(y*y%Pp!==y2)throw new Error('Invalid public key.');if((y&1n)!==(odd?1n:0n))y=Pp-y;return[x,y,1n]}
+const bi=b=>{let n=0n;for(const x of b)n=(n<<8n)|BigInt(x);return n};
+const be=n=>{const o=new Uint8Array(32);for(let i=31;i>=0;i--){o[i]=Number(n&255n);n>>=8n}return o};
+const comp=p=>cat(Uint8Array.of(p[1]&1n?3:2),be(p[0]));
+async function ckd(node,i){
+  const I=await hmac512(node.c,cat(node.k,Uint8Array.of(i>>>24&255,i>>>16&255,i>>>8&255,i&255)));
+  const il=bi(I.slice(0,32));if(il>=Nn)throw new Error('Unusable child key.');
+  return{k:comp(aff(jadd(mulG(il),lift(bi(node.k.slice(1)),node.k[0]===3)))),c:I.slice(32)};
+}
+async function addrOf(pk,type){
+  if(type==='p2pkh')return b58ck(cat(Uint8Array.of(0),await h160(pk)));
+  if(type==='p2sh')return b58ck(cat(Uint8Array.of(5),await h160(cat(Uint8Array.of(0,20),await h160(pk)))));
+  if(type==='p2wpkh')return bechEnc(0,await h160(pk));
+  const P=lift(bi(pk.slice(1)),false),x=be(P[0]),tag=await sha(te.encode('TapTweak')),t=bi(await sha(cat(tag,tag,x)));
+  return bechEnc(1,be(aff(jadd(mulG(t),P))[0]));
+}
+const XV={'0488b21e':'xpub','049d7cb2':'ypub','04b24746':'zpub'};
+async function parseX(s){
+  s=s.trim();
+  if(/^[xyzXYZtuvUV]prv/.test(s))throw new Error('That is a PRIVATE key (xprv). Anyone who has it can take your funds. Do not paste it anywhere, and if you shared it, move your funds now.');
+  const b=b58(s);if(!b||b.length!==82)throw new Error('This is not a valid extended public key.');
+  const h=await sha(await sha(b.slice(0,78)));for(let i=0;i<4;i++)if(h[i]!==b[78+i])throw new Error('The key checksum does not match. Check for a typo or a missing character.');
+  const kind=XV[[...b.slice(0,4)].map(x=>x.toString(16).padStart(2,'0')).join('')];
+  if(!kind)throw new Error('Only single-signature mainnet keys (xpub, ypub, zpub) are supported for now.');
+  return{kind,c:b.slice(13,45),k:b.slice(45,78)};
+}
+async function derive(xp,type,chain,from,n){const root=await parseX(xp),cn=await ckd(root,chain),out=[];for(let i=from;i<from+n;i++)out.push(await addrOf((await ckd(cn,i)).k,type));return out}
+
+/* ---- address checks ---- */
+async function btcType(a){
+  if(/^(bc1|BC1)/.test(a)){
+    const r=bech(a);if(!r||r.h!=='bc'||!r.d.length)return null;
+    const v=r.d[0],prog=conv(r.d.slice(1));if(!prog)return null;
+    if(v===0&&r.enc==='bech32'){if(prog.length===20)return'p2wpkh';if(prog.length===32)return'p2wsh';return null}
+    if(v===1&&r.enc==='bech32m'&&prog.length===32)return'p2tr';
+    return null;
+  }
+  if(/^[13][1-9A-HJ-NP-Za-km-z]{24,34}$/.test(a)){
+    const b=b58(a);if(!b||b.length!==25)return null;
+    const h=await sha(await sha(b.slice(0,21)));for(let i=0;i<4;i++)if(h[i]!==b[21+i])return null;
+    return b[0]===0?'p2pkh':b[0]===5?'p2sh':null;
+  }
+  return null;
+}
+const TN={p2pkh:'Legacy (P2PKH)',p2sh:'Script / nested SegWit (P2SH)',p2wpkh:'Native SegWit (P2WPKH)',p2wsh:'Native SegWit script (P2WSH)',p2tr:'Taproot (P2TR)'};
+function btcVerdict(type,s){
+  const cs=s.chain_stats,ms=s.mempool_stats;
+  const bal=(cs.funded_txo_sum-cs.spent_txo_sum+ms.funded_txo_sum-ms.spent_txo_sum)/1e8;
+  const spent=cs.spent_txo_count+ms.spent_txo_count,txs=cs.tx_count+ms.tx_count;
+  let st,why;
+  if(s.p2pk){st=bal>0?'risk':'rev';why=s.p2pk}
+  else if(type==='p2tr'){
+    if(bal>0){st='risk';why='Taproot puts the public key inside the address, so it is visible from the first deposit.'}
+    else if(txs>0){st='rev';why='Taproot key is public and the address is now empty.'}
+    else{st='rev';why='Taproot addresses show their key even before use. Nothing is held here.'}
+  }else if(spent>0){
+    st=bal>0?'risk':'rev';
+    why=`This address has spent ${spent} time${spent>1?'s':''}, which published its ${type==='p2sh'||type==='p2wsh'?'script and keys':'key'}${bal>0?', and it still holds funds.':'. It is empty now.'}`;
+  }else if(txs>0||bal>0){st='hid';why='Received funds but has never spent, so only a hash of the key is public.'}
+  else{st='unu';why='No transactions on record.'}
+  return{st,why,bal:fmt(bal)+' BTC',risk:st==='risk'?bal:0,unit:'BTC'};
+}
+async function getJSON(u){for(let t=0;;t++){const r=await fetch(u,{cache:'no-store'});if(r.status===429&&t<4){await sleep(1500*(t+1));continue}if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}}
+async function btcStats(a){
+  try{return await getJSON('https://mempool.space/api/address/'+encodeURIComponent(a))}
+  catch(e){return await getJSON('https://blockstream.info/api/address/'+encodeURIComponent(a))}
+}
+const RPC=['https://ethereum-rpc.publicnode.com','https://eth.llamarpc.com','https://cloudflare-eth.com'];
+async function rpc(method,params){
+  let last;
+  for(const u of RPC){try{const r=await fetch(u,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:1,method,params})});const j=await r.json();if(j.error)throw new Error(j.error.message);return j.result}catch(e){last=e}}
+  throw last;
+}
+async function ethCheck(a){
+  const[n,b,code]=await Promise.all([rpc('eth_getTransactionCount',[a,'latest']),rpc('eth_getBalance',[a,'latest']),rpc('eth_getCode',[a,'latest'])]);
+  const nonce=parseInt(n,16),wei=BigInt(b),bal=Number(wei/10n**12n)/1e6;
+  const isContract=code&&code!=='0x'&&!code.toLowerCase().startsWith('0xef0100');
+  let st,why;
+  if(isContract){st='con';why='This is a smart-contract account, not a single key.'}
+  else if(nonce>0){st=wei>0n?'risk':'rev';why=`This account has sent ${nonce} transaction${nonce>1?'s':''}, and every signature reveals the public key${wei>0n?'. It still holds funds.':'. It is empty.'}`}
+  else if(wei>0n){st='hid';why='Has received funds but never sent a transaction, so the key is still hidden.'}
+  else{st='unu';why='No activity on record.'}
+  return{type:'Ethereum account',st,why,bal:fmt(bal)+' ETH',risk:st==='risk'?bal:0,unit:'ETH'};
+}
+function fmt(x){return x===0?'0':x<0.0001?x.toExponential(2):x.toLocaleString('en',{maximumFractionDigits:x<1?6:4})}
+async function check(a){
+  if(/^0x[0-9a-fA-F]{40}$/.test(a)){try{return{addr:a,...await ethCheck(a)}}catch(e){return{addr:a,type:'Ethereum account',st:'err',why:'Could not reach a public Ethereum node from this page.',bal:'–',risk:0}}}
+  const t=await btcType(a);
+  if(!t)return{addr:a,type:'Not recognised',st:'err',why:/^[xyz]pub/.test(a)?'This is an extended public key. Use the "Whole wallet" tab to scan it.':'Not a valid Bitcoin mainnet or Ethereum address. Check for typos.',bal:'–',risk:0};
+  try{const s=await btcStats(a);if(P2PK_KEYS[a])s.p2pk=P2PK_KEYS[a];return{addr:a,type:TN[t],...btcVerdict(t,s)}}
+  catch(e){return{addr:a,type:TN[t],st:'err',why:(t==='p2tr'?'Taproot: the key is visible by design, whatever the history. ':'')+'Could not reach the blockchain lookup from here (offline, or this viewer blocks outside requests). Open the page in a normal browser to run the full check.',bal:'–',risk:0}}
+}
+
+/* ---- rendering ---- */
+let rows=SAMPLE,mode='addr',scanned=0;
+const ORDER=['risk','rev','hid','unu','con','err'];
+function render(sample){
+  const n=rows.length,cnt={};for(const r of rows)cnt[r.st]=(cnt[r.st]||0)+1;
+  const btc=rows.filter(r=>r.unit==='BTC').reduce((s,r)=>s+r.risk,0),eth=rows.filter(r=>r.unit==='ETH').reduce((s,r)=>s+r.risk,0);
+  $('vRisk').textContent=eth>0&&btc===0?fmt(eth)+' ETH':fmt(btc)+' BTC';
+  $('vEth').hidden=!(eth>0&&btc>0);$('vEth').textContent='+ '+fmt(eth)+' ETH';
+  $('vCnt').textContent=(cnt.risk||0)+' of '+n;
+  $('cCnt').textContent=mode==='wallet'?'used addresses with funds at risk':'addresses with funds at risk';
+  $('bar').innerHTML=ORDER.filter(k=>cnt[k]).map(k=>`<span style="width:${cnt[k]/n*100}%;background:${ST[k].col}" title="${ST[k].t}: ${cnt[k]}"></span>`).join('');
+  $('leg').innerHTML=ORDER.filter(k=>cnt[k]).map(k=>`<span><i class="dot" style="background:${ST[k].col}"></i>${ST[k].t} ${cnt[k]}</span>`).join('');
+  const list=mode==='wallet'?[...rows].sort((a,b)=>ORDER.indexOf(a.st)-ORDER.indexOf(b.st)||b.risk-a.risk):rows;
+  $('board').innerHTML=list.length?list.map(r=>{const s=ST[r.st];const todo=r.unit==='ETH'&&r.st==='risk'?ETH_TODO:s.todo;return`<div class="item"><div class="tag ${s.c}">${s.t}</div><div><div class="addr">${esc(r.addr)}</div><div class="meta">${r.path?esc(r.path)+' · ':''}${esc(r.type)} · balance ${esc(r.bal)}</div><p class="why">${esc(r.why)}</p>${todo?`<p class="todo">${esc(todo)}</p>`:''}${s.qd?`<details><summary>What happens on Q-Day</summary><p>${esc(s.qd)}</p></details>`:''}</div></div>`}).join(''):'<p class="empty">No used addresses found yet.</p>';
+  $('sampleNote').hidden=!sample;
+}
+async function runAddr(){
+  const list=[...new Set($('addrs').value.split(/[\s,;]+/).map(s=>s.trim()).filter(Boolean))].slice(0,20);
+  if(!list.length){$('addrs').focus();return}
+  mode='addr';$('go').disabled=true;$('go').textContent='Checking…';$('prog').textContent='';
+  rows=[];
+  for(const a of list){rows.push(await check(a));render(false)}
+  $('go').disabled=false;$('go').textContent='Check exposure';
+}
+
+/* ---- wallet scan ---- */
+const GAP=20,MAXI=400,PAR=4;let stopReq=false;
+const PATHN={p2pkh:'legacy',p2sh:'nested SegWit',p2wpkh:'native SegWit',p2tr:'Taproot'};
+async function scanChain(cn,type,chain,tick){
+  let gap=0,i=0;const used=[];
+  while(gap<GAP&&i<MAXI&&!stopReq){
+    const idx=[];for(let j=0;j<PAR&&i<MAXI;j++)idx.push(i++);
+    const res=await Promise.all(idx.map(async n=>{const a=await addrOf((await ckd(cn,n)).k,type);return{n,a,s:await btcStats(a)}}));
+    for(const r of res){tick();const act=r.s.chain_stats.tx_count+r.s.mempool_stats.tx_count>0;if(act){gap=0;used.push(r)}else gap++}
+  }
+  return used;
+}
+async function runWallet(){
+  $('xwarn').textContent='';
+  let root;try{root=await parseX($('xpub').value)}catch(e){$('xwarn').textContent=e.message;return}
+  mode='wallet';stopReq=false;scanned=0;rows=[];render(false);
+  $('scan').disabled=true;$('scan').textContent='Scanning…';$('stop').hidden=false;
+  const tick=()=>{scanned++;$('prog').textContent=`${scanned} addresses checked…`};
+  try{
+    const sel=$('xtype').value;
+    let types=sel!=='auto'?[sel]:root.kind==='ypub'?['p2sh']:root.kind==='zpub'?['p2wpkh']:null;
+    const recv={};
+    if(!types){
+      types=[];$('prog').textContent='Detecting address type…';
+      for(const t of ['p2wpkh','p2pkh','p2tr']){
+        const cn=await ckd(root,0);recv[t]=cn;
+        const probe=await Promise.all([0,1,2].map(async n=>btcStats(await addrOf((await ckd(cn,n)).k,t))));
+        scanned+=3;if(probe.some(s=>s.chain_stats.tx_count+s.mempool_stats.tx_count>0))types.push(t);
+      }
+    }
+    for(const t of types){
+      for(const chain of [0,1]){
+        const cn=chain===0&&recv[t]?recv[t]:await ckd(root,chain);
+        const used=await scanChain(cn,t,chain,tick);
+        for(const u of used){rows.push({addr:u.a,type:TN[t],path:(chain?'Change':'Receive')+' #'+u.n,...btcVerdict(t,u.s)})}
+        render(false);
+      }
+    }
+    const tn=types.map(t=>PATHN[t]).join(' + ');
+    $('prog').textContent=stopReq?`Stopped after ${scanned} addresses.`:types.length?`Done: ${scanned} addresses checked (${tn}), ${rows.length} with activity.`:`Done: no activity found for this key in native SegWit, legacy or Taproot. If your wallet uses another type, pick it above.`;
+  }catch(e){
+    $('prog').textContent='';$('xwarn').textContent='Could not reach the blockchain lookup from here. Open the page in a normal browser to scan a wallet.';
+  }
+  render(false);
+  $('scan').disabled=false;$('scan').textContent='Scan wallet';$('stop').hidden=true;
+}
+
+/* ---- events ---- */
+function tab(w){const W=w==='W';$('tA').setAttribute('aria-selected',String(!W));$('tW').setAttribute('aria-selected',String(W));$('pA').hidden=W;$('pW').hidden=!W}
+$('tA').addEventListener('click',()=>tab('A'));
+$('tW').addEventListener('click',()=>tab('W'));
+$('go').addEventListener('click',runAddr);
+$('scan').addEventListener('click',runWallet);
+$('stop').addEventListener('click',()=>{stopReq=true});
+$('addrs').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.metaKey||e.ctrlKey))runAddr()});
+$('ex').addEventListener('click',()=>{$('addrs').value='1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa\nbc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h\n0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045';runAddr()});
+$('clr').addEventListener('click',()=>{$('addrs').value='';rows=SAMPLE;mode='addr';$('prog').textContent='';render(true);$('addrs').focus()});
+$('share').addEventListener('click',async()=>{
+  const n=rows.length,r=rows.filter(x=>x.st==='risk').length;
+  const txt=`I checked ${n} ${mode==='wallet'?'wallet ':''}address${n===1?'':'es'} with Qeyline: ${r} ${r===1?'has':'have'} funds behind a key that a future quantum computer could break. Check yours before Q-Day.`;
+  try{await navigator.clipboard.writeText(txt);$('toast').textContent='Copied.'}catch(e){$('toast').textContent=txt}
+});
+window.QX={btcType,btcVerdict,rmd160,derive,parseX};
+render(true);
+}
+</script>
+</body>
+</html>
