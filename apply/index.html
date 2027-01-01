@@ -110,7 +110,8 @@ $('f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b
  try{const r=await fetch(CONFIG.endpoint,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d),signal:AbortSignal.timeout(25000)}),j=await r.json();
   if(j.closed){show('closed');scrollTo(0,0)}else if(j.ok)done();else throw 0}
  catch{$('err').textContent=T[L].fail}finally{$('send').disabled=false;$('send').textContent=T[L].send}});
-paint();show(byDate());
+const TEST=new URLSearchParams(location.search).has('prueba'); // ?prueba shows the form early; the backend only accepts +test@ emails then
+paint();show(TEST?'open':byDate());
 // A page left open changes by itself at opening time, never while someone is writing.
 setInterval(()=>{if(!PRE&&view==='soon')show(byDate())},20000);
 window.__show=show;

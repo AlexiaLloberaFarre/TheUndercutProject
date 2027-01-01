@@ -15,6 +15,12 @@ function preparar() {
   Logger.log('Sheet: ' + s.getUrl());
 }
 
+// Opening the web app URL in a browser says whether it is ready.
+function doGet() {
+  var ok = !!PropertiesService.getScriptProperties().getProperty('HOJA');
+  return ContentService.createTextOutput(ok ? 'Conectado. Ya puede recibir candidaturas.' : 'Falta ejecutar la función "preparar".');
+}
+
 function doPost(e) {
   var lock = LockService.getScriptLock();
   try {
