@@ -111,7 +111,7 @@ Beyond the car, I’ve worked as a high-performance teams and executive coach, a
 | --- | --- | --- | --- |
 | Trackside Career Session | 90 minutes plus a follow-up call | 90 min | 250 EUR |
 | Student rate | Same session, two places a month (handwritten "2 places a month") | 90 min | 150 EUR |
-| Eight-week sprint | Four sessions and message reviews | 60 min per session | 700 EUR |
+| Three-month programme | Four sessions (two in the first month, then one a month) and message reviews | 60 min per session | 700 EUR |
 
 - How it works: 1 Choose your session and a time that suits you. 2 You’ll receive a confirmation and payment details by email within 24 hours (or: Pay securely when you book; your confirmation email includes the Microsoft Teams link, when a scheduling service is connected). 3 Sessions take place by video call. In-person sessions available on request.
 - Booking: built-in calendar driven by data/availability.json, or per-offer scheduling links in data/booking.json (Calendly etc. for payment + Teams).

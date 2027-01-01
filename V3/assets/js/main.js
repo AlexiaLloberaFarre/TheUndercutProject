@@ -13,7 +13,7 @@
   const SESSIONS = [
     { id: 'career', name: 'Trackside Career Session', minutes: 90, price: 250, meta: '90 min + follow-up call', fill: 62, tag: 'Career session', desc: 'A 90-minute deep dive into where you are and where you want to go in motorsport, followed by a short call a few weeks later to check progress and adjust the plan.' },
     { id: 'student', name: 'Student rate', minutes: 90, price: 150, meta: '90 min + follow-up call · students', fill: 62, badge: '2 places a month', tag: 'Student rate', desc: 'The same Trackside Career Session at a reduced rate for students. Two places each month, first come first served.' },
-    { id: 'sprint', name: 'Eight-week sprint', minutes: 60, price: 700, meta: '4 sessions · 8 weeks · message reviews', fill: 38, tag: 'Sprint', full: true, desc: 'Four one-to-one sessions over eight weeks, plus written feedback on your messages in between: applications, emails to teams, interview prep. Book the first session here; the rest are scheduled together.' }
+    { id: 'sprint', name: 'Three-month programme', minutes: 60, price: 700, meta: '4 sessions · 3 months · message reviews', fill: 38, tag: 'Programme', full: true, desc: 'Four one-to-one sessions over three months: two in the first month, then one a month. Plus written feedback on your messages in between: applications, emails to teams, interview prep. Book the first session here; the rest are scheduled together.' }
   ];
   const LAPS = [
     { period: '2025 — 2026', disc: 'Formula 1', role: 'Trackside Electronics Support Engineer', org: 'Cadillac Formula 1 Team', where: 'United Kingdom · USA', desc: 'Part of the founding trackside group that built the team from the ground up ahead of its first Grand Prix: garage and trackside systems, electronics and processes, car build and pre-season running.', tags: ['Team start-up', 'Trackside systems', 'Power unit & electronics'], hot: [0], img: 'assets/img/career/cadillac-f1.jpg' },
@@ -175,7 +175,7 @@
       ${s.badge ? `<span class="mod__badge mono">${esc(s.badge)}</span>` : ''}
       <span class="mod__meta mono">${esc(s.meta)}</span>
       <span class="mod__name">${esc(s.name)}</span>
-      <span class="mod__price">${money(s.price)}<small>${s.full ? 'full sprint' : 'per session'}</small></span>
+      <span class="mod__price">${money(s.price)}<small>${s.full ? 'full programme' : 'per session'}</small></span>
       <span class="mod__desc">${esc(s.desc)}</span>
       <span class="bar"><span>0:00</span><i style="--fill:${s.fill}%"></i><span>${clock2(s.minutes)}</span></span>
       <span class="mod__select">Select →</span>

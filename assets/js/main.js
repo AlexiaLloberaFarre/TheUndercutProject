@@ -84,12 +84,12 @@
     },
     {
       id: 'sprint',
-      name: 'Eight-week sprint',
+      name: 'Three-month programme',
       minutes: 60,
       price: 700,
-      meta: '4 sessions · 8 weeks · message reviews',
-      tag: 'Sprint',
-      desc: 'Four one-to-one sessions over eight weeks, plus written feedback on your messages in between: applications, emails to teams, interview prep. Book the first session here; the rest are scheduled together.'
+      meta: '4 sessions · 3 months · message reviews',
+      tag: 'Programme',
+      desc: 'Four one-to-one sessions over three months: two in the first month, then one a month. Plus written feedback on your messages in between: applications, emails to teams, interview prep. Book the first session here; the rest are scheduled together.'
     }
   ];
 
@@ -310,7 +310,7 @@
       ${s.badge ? `<span class="price__badge">${esc(s.badge)}</span>` : ''}
       <span class="price__meta">${esc(s.meta)}</span>
       <span class="price__name">${esc(s.name)}</span>
-      <span class="price__amount">${money(s.price)}<small>${s.id === 'sprint' ? 'for the full sprint' : 'per session'}</small></span>
+      <span class="price__amount">${money(s.price)}<small>${s.id === 'sprint' ? 'for the full programme' : 'per session'}</small></span>
       <p class="price__desc">${esc(s.desc)}</p>
       <span class="duration" aria-label="Session length ${clock(s.minutes)}"><span>0:00</span><span class="duration__bar"><i style="left:${s.minutes >= 90 ? 62 : 38}%"></i></span><span>${clock(s.minutes)}</span></span>
       <span class="price__select">Select</span>

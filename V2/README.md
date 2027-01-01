@@ -19,7 +19,7 @@ Open `V2/index.html`; nothing from the V1 design is reused, only the content.
 - **Motorsport** — the career as a glowing red timeline ("laps"), education and
   beyond-the-paddock entries.
 - **Speaker** — stage photo, formats, languages and a tap-to-expand topics list.
-- **Mentoring** — the three offers (€250 / €150 student / €700 sprint), the
+- **Mentoring** — the three offers (€250 / €150 student / €700 programme), the
   booking calendar driven by `data/availability.json`, or a payment/Teams
   scheduling link per offer from `data/booking.json`.
 - **Contact** — form delivered to contact@alexiallobera.com via FormSubmit
