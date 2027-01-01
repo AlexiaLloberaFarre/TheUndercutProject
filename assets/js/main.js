@@ -84,12 +84,12 @@
     },
     {
       id: 'sprint',
-      name: 'Three-month programme',
+      name: 'Twelve-week programme',
       minutes: 60,
       price: 700,
-      meta: '4 sessions · 3 months · message reviews',
+      meta: '4 sessions · 12 weeks · message reviews',
       tag: 'Programme',
-      desc: 'Four one-to-one sessions over three months: two in the first month, then one a month. Plus written feedback on your messages in between: applications, emails to teams, interview prep. Book the first session here; the rest are scheduled together.'
+      desc: 'Four one-to-one sessions over 12 weeks: two in the first month, then one a month. Plus written feedback on your messages in between: applications, emails to teams, interview prep. Book the first session here; the rest are scheduled together.'
     }
   ];
 

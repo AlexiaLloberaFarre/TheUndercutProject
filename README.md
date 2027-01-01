@@ -103,7 +103,7 @@ A static website cannot charge cards or create Teams meetings on its own, so thi
   "links": {
     "career":  "https://calendly.com/you/trackside-career-session",
     "student": "https://calendly.com/you/student-rate",
-    "sprint":  "https://calendly.com/you/three-month-programme"
+    "sprint":  "https://calendly.com/you/twelve-week-programme"
   },
   "note": "Pay securely when you book. Your confirmation email includes the Microsoft Teams link."
 }
@@ -156,7 +156,7 @@ Edit the `SESSIONS` array at the top of `assets/js/main.js`:
 | --- | --- | --- |
 | Trackside Career Session | 90 minutes plus a follow-up call | €250 |
 | Student rate | Same session, two places a month | €150 |
-| Three-month programme | Four sessions (two in the first month, then one a month) and message reviews | €700 |
+| Twelve-week programme | Four sessions (two in the first month, then one a month) and message reviews | €700 |
 
 ## 6. Career, education and texts
 
@@ -199,7 +199,7 @@ Bookings (included in Microsoft 365 Business) does exactly that:
 1. In Microsoft 365, open **Bookings** and create a booking page named
    **The Undercut Project** (staff: Alexia, alexia@zenithstrategy.io).
 2. Add three services: *Trackside Career Session* (90 min, €250), *Student
-   rate* (90 min, €150), *Three-month programme — first session* (60 min, €700).
+   rate* (90 min, €150), *Twelve-week programme — first session* (60 min, €700).
    Turn on **Add online meeting** (Teams) for each.
 3. Set the business hours to Mon–Fri 15:30–19:30 and the buffer / lead time
    you want. Bookings reads your Outlook free/busy automatically.
